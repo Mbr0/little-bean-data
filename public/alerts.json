@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T06:01:57.968Z",
+  "generated": "2026-11-30T06:03:09.155Z",
   "alerts": [
     {
       "id": "rappelconso-2026-11-0214",
@@ -7474,36 +7474,6 @@
       ],
       "foodGroups": [
         "meat"
-      ],
-      "pregnancyRelevance": "medium",
-      "audience": "general",
-      "hazardTypes": [
-        "allergen"
-      ],
-      "dietRelevant": true,
-      "pregnancySummaryKey": "allergen"
-    },
-    {
-      "id": "cfia-82572",
-      "source": "CFIA",
-      "date": "2026-08-31",
-      "title": {
-        "en": "Compliments brand Smashed 100% Chicken Burgers recalled due to undeclared egg",
-        "fr": "Compliments brand Smashed 100% Chicken Burgers recalled due to undeclared egg",
-        "nl": "Compliments brand Smashed 100% Chicken Burgers recalled due to undeclared egg"
-      },
-      "description": {
-        "en": "Egg",
-        "fr": "Egg",
-        "nl": "Egg"
-      },
-      "url": "https://recalls-rappels.canada.ca/en/alert-recall/compliments-brand-smashed-100-chicken-burgers-recalled-due-undeclared-egg-0",
-      "countries": [
-        "CA"
-      ],
-      "foodGroups": [
-        "meat",
-        "egg"
       ],
       "pregnancyRelevance": "medium",
       "audience": "general",
