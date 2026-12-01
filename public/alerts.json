@@ -1,6 +1,178 @@
 {
-  "generated": "2026-11-30T06:03:09.155Z",
+  "generated": "2026-12-01T06:02:05.078Z",
   "alerts": [
+    {
+      "id": "rappelconso-2026-11-0228",
+      "source": "RappelConso",
+      "date": "2026-11-30",
+      "title": {
+        "en": "item n° : dv7092",
+        "fr": "item n° : dv7092",
+        "nl": "item n° : dv7092"
+      },
+      "description": {
+        "en": "présence de escherichia coli productrice de shiga toxine. - escherichia coli shiga toxinogène (stec)",
+        "fr": "présence de escherichia coli productrice de shiga toxine. - escherichia coli shiga toxinogène (stec)",
+        "nl": "présence de escherichia coli productrice de shiga toxine. - escherichia coli shiga toxinogène (stec)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24223/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-11-0213",
+      "source": "RappelConso",
+      "date": "2026-11-30",
+      "title": {
+        "en": "salers aop fqc - vendu au rayon fromagerie à la coupe",
+        "fr": "salers aop fqc - vendu au rayon fromagerie à la coupe",
+        "nl": "salers aop fqc - vendu au rayon fromagerie à la coupe"
+      },
+      "description": {
+        "en": "présence de listéria monocytogenes - listeria monocytogenes (agent responsable de la listériose)",
+        "fr": "présence de listéria monocytogenes - listeria monocytogenes (agent responsable de la listériose)",
+        "nl": "présence de listéria monocytogenes - listeria monocytogenes (agent responsable de la listériose)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24208/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "dairy"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "microbial"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "listeria"
+    },
+    {
+      "id": "rappelconso-2026-11-0131",
+      "source": "RappelConso",
+      "date": "2026-11-30",
+      "title": {
+        "en": "perfetto moka nocciola - multipack perfetto moka nocciola",
+        "fr": "perfetto moka nocciola - multipack perfetto moka nocciola",
+        "nl": "perfetto moka nocciola - multipack perfetto moka nocciola"
+      },
+      "description": {
+        "en": "teneurs en ochratoxine a supérieures aux limites réglementaires autorisées. - autres contaminants chimiques",
+        "fr": "teneurs en ochratoxine a supérieures aux limites réglementaires autorisées. - autres contaminants chimiques",
+        "nl": "teneurs en ochratoxine a supérieures aux limites réglementaires autorisées. - autres contaminants chimiques"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24122/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "chemical"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "chemical"
+    },
+    {
+      "id": "rappelconso-2026-11-0217",
+      "source": "RappelConso",
+      "date": "2026-11-30",
+      "title": {
+        "en": "araignée de porc marinée vendu au rayon traditionnel",
+        "fr": "araignée de porc marinée vendu au rayon traditionnel",
+        "nl": "araignée de porc marinée vendu au rayon traditionnel"
+      },
+      "description": {
+        "en": "présence de salmonelle - salmonella spp (agent responsable de la salmonellose)",
+        "fr": "présence de salmonelle - salmonella spp (agent responsable de la salmonellose)",
+        "nl": "présence de salmonelle - salmonella spp (agent responsable de la salmonellose)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24212/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "microbial"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "salmonella"
+    },
+    {
+      "id": "rappelconso-2026-11-0205",
+      "source": "RappelConso",
+      "date": "2026-11-30",
+      "title": {
+        "en": "cacao en poudre fairtrade bio 125g",
+        "fr": "cacao en poudre fairtrade bio 125g",
+        "nl": "cacao en poudre fairtrade bio 125g"
+      },
+      "description": {
+        "en": "présence d'ochratoxine à un seuil supérieur à la réglementation - autres contaminants biologiques",
+        "fr": "présence d'ochratoxine à un seuil supérieur à la réglementation - autres contaminants biologiques",
+        "nl": "présence d'ochratoxine à un seuil supérieur à la réglementation - autres contaminants biologiques"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24200/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "chemical"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "chemical"
+    },
+    {
+      "id": "rappelconso-2026-11-0220",
+      "source": "RappelConso",
+      "date": "2026-11-30",
+      "title": {
+        "en": "ravioles au chevre barquette 240 gr",
+        "fr": "ravioles au chevre barquette 240 gr",
+        "nl": "ravioles au chevre barquette 240 gr"
+      },
+      "description": {
+        "en": "présence de listeria monocytogenes <10 ufc/gr - listeria monocytogenes (agent responsable de la listériose)",
+        "fr": "présence de listeria monocytogenes <10 ufc/gr - listeria monocytogenes (agent responsable de la listériose)",
+        "nl": "présence de listeria monocytogenes <10 ufc/gr - listeria monocytogenes (agent responsable de la listériose)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24215/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "dairy"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "microbial"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "listeria"
+    },
     {
       "id": "rappelconso-2026-11-0214",
       "source": "RappelConso",
@@ -4924,33 +5096,63 @@
       "pregnancySummaryKey": "listeria"
     },
     {
-      "id": "cfia-82581",
-      "source": "CFIA",
-      "date": "2026-09-01",
+      "id": "rappelconso-2026-11-0218",
+      "source": "RappelConso",
+      "date": "2026-11-30",
       "title": {
-        "en": "Coaticook brand Aged Cheddar Cheese recalled due to Listeria monocytogenes",
-        "fr": "Coaticook brand Aged Cheddar Cheese recalled due to Listeria monocytogenes",
-        "nl": "Coaticook brand Aged Cheddar Cheese recalled due to Listeria monocytogenes"
+        "en": "snacks fromage prix mini 100g",
+        "fr": "snacks fromage prix mini 100g",
+        "nl": "snacks fromage prix mini 100g"
       },
       "description": {
-        "en": "Listeria",
-        "fr": "Listeria",
-        "nl": "Listeria"
+        "en": "erreur d’étiquetage : risque d'allergène non déclaré.¤ - substances allergisantes non déclarées",
+        "fr": "erreur d’étiquetage : risque d'allergène non déclaré.¤ - substances allergisantes non déclarées",
+        "nl": "erreur d’étiquetage : risque d'allergène non déclaré.¤ - substances allergisantes non déclarées"
       },
-      "url": "https://recalls-rappels.canada.ca/en/alert-recall/coaticook-brand-aged-cheddar-cheese-recalled-due-listeria-monocytogenes",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24213/interne",
       "countries": [
-        "CA"
+        "FR"
       ],
       "foodGroups": [
         "dairy"
       ],
-      "pregnancyRelevance": "high",
+      "pregnancyRelevance": "medium",
       "audience": "pregnant_adult",
       "hazardTypes": [
-        "microbial"
+        "allergen",
+        "labeling"
       ],
       "dietRelevant": true,
-      "pregnancySummaryKey": "listeria"
+      "pregnancySummaryKey": "allergen"
+    },
+    {
+      "id": "fda-637267c35278",
+      "source": "FDA",
+      "date": "2026-11-30",
+      "title": {
+        "en": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
+        "fr": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
+        "nl": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen"
+      },
+      "description": {
+        "en": "Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
+        "fr": "Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
+        "nl": "Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions"
+      },
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+      "countries": [
+        "US"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "medium",
+      "audience": "general",
+      "hazardTypes": [
+        "allergen"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "allergen"
     },
     {
       "id": "fda-699ce194fa50",
@@ -7482,6 +7684,179 @@
       ],
       "dietRelevant": true,
       "pregnancySummaryKey": "allergen"
+    },
+    {
+      "id": "rappelconso-2026-11-0226",
+      "source": "RappelConso",
+      "date": "2026-11-30",
+      "title": {
+        "en": "plaque à casser noisette caramélisées lait 2.5 kg",
+        "fr": "plaque à casser noisette caramélisées lait 2.5 kg",
+        "nl": "plaque à casser noisette caramélisées lait 2.5 kg"
+      },
+      "description": {
+        "en": "présence de corps étrangers d'origine minérale - blessures",
+        "fr": "présence de corps étrangers d'origine minérale - blessures",
+        "nl": "présence de corps étrangers d'origine minérale - blessures"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24221/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "dairy",
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [
+        "physical"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "physical"
+    },
+    {
+      "id": "rappelconso-2026-11-0225",
+      "source": "RappelConso",
+      "date": "2026-11-30",
+      "title": {
+        "en": "plaques à casser noisette caramélisées noir 2.5 kg",
+        "fr": "plaques à casser noisette caramélisées noir 2.5 kg",
+        "nl": "plaques à casser noisette caramélisées noir 2.5 kg"
+      },
+      "description": {
+        "en": "petit corps étranger d'origine minérale retrouvé dans les éclats de noisettes caramélisées - inertes (verre, métal, plastique, papier, textile…)|blessures",
+        "fr": "petit corps étranger d'origine minérale retrouvé dans les éclats de noisettes caramélisées - inertes (verre, métal, plastique, papier, textile…)|blessures",
+        "nl": "petit corps étranger d'origine minérale retrouvé dans les éclats de noisettes caramélisées - inertes (verre, métal, plastique, papier, textile…)|blessures"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24220/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [
+        "physical"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "physical"
+    },
+    {
+      "id": "rappelconso-2026-11-0224",
+      "source": "RappelConso",
+      "date": "2026-11-30",
+      "title": {
+        "en": "tablette noisette caramélisées noir 85g",
+        "fr": "tablette noisette caramélisées noir 85g",
+        "nl": "tablette noisette caramélisées noir 85g"
+      },
+      "description": {
+        "en": "présence de corps étranger d'origine minérale - blessures",
+        "fr": "présence de corps étranger d'origine minérale - blessures",
+        "nl": "présence de corps étranger d'origine minérale - blessures"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24219/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [
+        "physical"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "physical"
+    },
+    {
+      "id": "rappelconso-2026-11-0223",
+      "source": "RappelConso",
+      "date": "2026-11-30",
+      "title": {
+        "en": "tablette noisettes caramélisées lait 85 ¤",
+        "fr": "tablette noisettes caramélisées lait 85 ¤",
+        "nl": "tablette noisettes caramélisées lait 85 ¤"
+      },
+      "description": {
+        "en": "corps étrangers d'origine minérale . - blessures",
+        "fr": "corps étrangers d'origine minérale . - blessures",
+        "nl": "corps étrangers d'origine minérale . - blessures"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24218/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "dairy",
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [
+        "physical"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "physical"
+    },
+    {
+      "id": "rappelconso-2026-11-0219",
+      "source": "RappelConso",
+      "date": "2026-11-30",
+      "title": {
+        "en": "filet de merlan papillon 100+",
+        "fr": "filet de merlan papillon 100+",
+        "nl": "filet de merlan papillon 100+"
+      },
+      "description": {
+        "en": "quantité abvt>35mg d'azote/100g de chair de poisson (l'abvt est un indicateur de fraîcheur des filets de certaines espèces). - autre risque",
+        "fr": "quantité abvt>35mg d'azote/100g de chair de poisson (l'abvt est un indicateur de fraîcheur des filets de certaines espèces). - autre risque",
+        "nl": "quantité abvt>35mg d'azote/100g de chair de poisson (l'abvt est un indicateur de fraîcheur des filets de certaines espèces). - autre risque"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24214/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "fish"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "nvwa-aprika-gegrilde-groenten-puree",
+      "source": "NVWA",
+      "date": "2026-11-30",
+      "title": {
+        "en": "Veiligheidswaarschuwing Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree",
+        "fr": "Veiligheidswaarschuwing Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree",
+        "nl": "Veiligheidswaarschuwing Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree"
+      },
+      "description": {
+        "en": "Jumbo Supermarkten waarschuwt voor Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree. Op de verpakkingen staat de houdbaarheidsdatum 30-12-2026. De juiste houdbaarheidsdatum is 30-11-2026. Eet de gevulde...",
+        "fr": "Jumbo Supermarkten waarschuwt voor Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree. Op de verpakkingen staat de houdbaarheidsdatum 30-12-2026. De juiste houdbaarheidsdatum is 30-11-2026. Eet de gevulde...",
+        "nl": "Jumbo Supermarkten waarschuwt voor Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree. Op de verpakkingen staat de houdbaarheidsdatum 30-12-2026. De juiste houdbaarheidsdatum is 30-11-2026. Eet de gevulde..."
+      },
+      "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/30/veiligheidswaarschuwing-jumbos-gevulde-paprika-mexicaans-jumbos-gevulde-paprika-gegrilde-groenten-puree",
+      "countries": [
+        "NL",
+        "BE"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
     },
     {
       "id": "rappelconso-2026-11-0215",
@@ -11095,34 +11470,6 @@
       ],
       "foodGroups": [
         "plant"
-      ],
-      "pregnancyRelevance": "low",
-      "audience": "general",
-      "hazardTypes": [],
-      "dietRelevant": true,
-      "pregnancySummaryKey": "general"
-    },
-    {
-      "id": "nvwa-ng-galbani-salame-tradizionale",
-      "source": "NVWA",
-      "date": "2026-09-01",
-      "title": {
-        "en": "Veiligheidswaarschuwing Galbani Salame Tradizionale",
-        "fr": "Veiligheidswaarschuwing Galbani Salame Tradizionale",
-        "nl": "Veiligheidswaarschuwing Galbani Salame Tradizionale"
-      },
-      "description": {
-        "en": "Lactalis Nederland waarschuwt voor ‘Salame Tradizionale’ van het merk Galbani. In de worst kunnen vreemde voorwerpen aanwezig zijn. Eet de worst niet. Zie de website van Galbani.",
-        "fr": "Lactalis Nederland waarschuwt voor ‘Salame Tradizionale’ van het merk Galbani. In de worst kunnen vreemde voorwerpen aanwezig zijn. Eet de worst niet. Zie de website van Galbani.",
-        "nl": "Lactalis Nederland waarschuwt voor ‘Salame Tradizionale’ van het merk Galbani. In de worst kunnen vreemde voorwerpen aanwezig zijn. Eet de worst niet. Zie de website van Galbani."
-      },
-      "url": "https://www.nvwa.nl/actueel/nieuws/2026/09/01/veiligheidswaarschuwing-galbani-salame-tradizionale",
-      "countries": [
-        "NL",
-        "BE"
-      ],
-      "foodGroups": [
-        "meat"
       ],
       "pregnancyRelevance": "low",
       "audience": "general",
