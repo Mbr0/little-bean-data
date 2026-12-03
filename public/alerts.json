@@ -1,6 +1,64 @@
 {
-  "generated": "2026-12-01T06:02:05.078Z",
+  "generated": "2026-12-03T05:46:28.698Z",
   "alerts": [
+    {
+      "id": "rappelconso-2026-11-0220",
+      "source": "RappelConso",
+      "date": "2026-12-01",
+      "title": {
+        "en": "ravioles au chevre barquette 240 gr",
+        "fr": "ravioles au chevre barquette 240 gr",
+        "nl": "ravioles au chevre barquette 240 gr"
+      },
+      "description": {
+        "en": "présence de listeria monocytogenes <10 ufc/gr - listeria monocytogenes (agent responsable de la listériose)",
+        "fr": "présence de listeria monocytogenes <10 ufc/gr - listeria monocytogenes (agent responsable de la listériose)",
+        "nl": "présence de listeria monocytogenes <10 ufc/gr - listeria monocytogenes (agent responsable de la listériose)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "dairy"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "microbial"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "listeria"
+    },
+    {
+      "id": "rappelconso-2026-11-0206",
+      "source": "RappelConso",
+      "date": "2026-12-01",
+      "title": {
+        "en": "steak haché de bœuf à la demande",
+        "fr": "steak haché de bœuf à la demande",
+        "nl": "steak haché de bœuf à la demande"
+      },
+      "description": {
+        "en": "suite à la présence de salmonella spp (agent responsable de la salmonellose) - salmonella spp (agent responsable de la salmonellose)",
+        "fr": "suite à la présence de salmonella spp (agent responsable de la salmonellose) - salmonella spp (agent responsable de la salmonellose)",
+        "nl": "suite à la présence de salmonella spp (agent responsable de la salmonellose) - salmonella spp (agent responsable de la salmonellose)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24201/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "microbial"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "salmonella"
+    },
     {
       "id": "rappelconso-2026-11-0228",
       "source": "RappelConso",
@@ -143,35 +201,6 @@
       ],
       "dietRelevant": true,
       "pregnancySummaryKey": "chemical"
-    },
-    {
-      "id": "rappelconso-2026-11-0220",
-      "source": "RappelConso",
-      "date": "2026-11-30",
-      "title": {
-        "en": "ravioles au chevre barquette 240 gr",
-        "fr": "ravioles au chevre barquette 240 gr",
-        "nl": "ravioles au chevre barquette 240 gr"
-      },
-      "description": {
-        "en": "présence de listeria monocytogenes <10 ufc/gr - listeria monocytogenes (agent responsable de la listériose)",
-        "fr": "présence de listeria monocytogenes <10 ufc/gr - listeria monocytogenes (agent responsable de la listériose)",
-        "nl": "présence de listeria monocytogenes <10 ufc/gr - listeria monocytogenes (agent responsable de la listériose)"
-      },
-      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24215/interne",
-      "countries": [
-        "FR"
-      ],
-      "foodGroups": [
-        "dairy"
-      ],
-      "pregnancyRelevance": "high",
-      "audience": "pregnant_adult",
-      "hazardTypes": [
-        "microbial"
-      ],
-      "dietRelevant": true,
-      "pregnancySummaryKey": "listeria"
     },
     {
       "id": "rappelconso-2026-11-0214",
@@ -1024,6 +1053,35 @@
       "pregnancySummaryKey": "salmonella"
     },
     {
+      "id": "fda-8715f418b1f6",
+      "source": "FDA",
+      "date": "2026-11-16",
+      "title": {
+        "en": "ALDI Recalls Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni Because Of Possible Health Risk",
+        "fr": "ALDI Recalls Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni Because Of Possible Health Risk",
+        "nl": "ALDI Recalls Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni Because Of Possible Health Risk"
+      },
+      "description": {
+        "en": "ALDI of Batavia, IL, is recalling Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni sold at select stores because the products may not have been stored, distributed or sold at appropriate temperatures, which may allow growth of pathogens including Clostridium botulinum",
+        "fr": "ALDI of Batavia, IL, is recalling Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni sold at select stores because the products may not have been stored, distributed or sold at appropriate temperatures, which may allow growth of pathogens including Clostridium botulinum",
+        "nl": "ALDI of Batavia, IL, is recalling Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni sold at select stores because the products may not have been stored, distributed or sold at appropriate temperatures, which may allow growth of pathogens including Clostridium botulinum"
+      },
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because",
+      "countries": [
+        "US"
+      ],
+      "foodGroups": [
+        "dairy"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "microbial"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "microbial"
+    },
+    {
       "id": "favv-terugroeping-van-ramaut",
       "source": "FAVV",
       "date": "2026-11-16",
@@ -1054,35 +1112,6 @@
       ],
       "dietRelevant": true,
       "pregnancySummaryKey": "salmonella"
-    },
-    {
-      "id": "fda-8715f418b1f6",
-      "source": "FDA",
-      "date": "2026-11-16",
-      "title": {
-        "en": "ALDI Recalls Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni Because Of Possible Health Risk",
-        "fr": "ALDI Recalls Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni Because Of Possible Health Risk",
-        "nl": "ALDI Recalls Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni Because Of Possible Health Risk"
-      },
-      "description": {
-        "en": "ALDI of Batavia, IL, is recalling Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni sold at select stores because the products may not have been stored, distributed or sold at appropriate temperatures, which may allow growth of pathogens including Clostridium botulinum",
-        "fr": "ALDI of Batavia, IL, is recalling Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni sold at select stores because the products may not have been stored, distributed or sold at appropriate temperatures, which may allow growth of pathogens including Clostridium botulinum",
-        "nl": "ALDI of Batavia, IL, is recalling Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni sold at select stores because the products may not have been stored, distributed or sold at appropriate temperatures, which may allow growth of pathogens including Clostridium botulinum"
-      },
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because",
-      "countries": [
-        "US"
-      ],
-      "foodGroups": [
-        "dairy"
-      ],
-      "pregnancyRelevance": "high",
-      "audience": "pregnant_adult",
-      "hazardTypes": [
-        "microbial"
-      ],
-      "dietRelevant": true,
-      "pregnancySummaryKey": "microbial"
     },
     {
       "id": "rappelconso-2026-11-0105",
@@ -5096,6 +5125,124 @@
       "pregnancySummaryKey": "listeria"
     },
     {
+      "id": "rappelconso-2026-12-0014",
+      "source": "RappelConso",
+      "date": "2026-12-02",
+      "title": {
+        "en": "croustillou reblochon lardon",
+        "fr": "croustillou reblochon lardon",
+        "nl": "croustillou reblochon lardon"
+      },
+      "description": {
+        "en": "présence de gluten - substances allergisantes non déclarées",
+        "fr": "présence de gluten - substances allergisantes non déclarées",
+        "nl": "présence de gluten - substances allergisantes non déclarées"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24240/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "dairy"
+      ],
+      "pregnancyRelevance": "medium",
+      "audience": "general",
+      "hazardTypes": [
+        "allergen",
+        "labeling"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "allergen"
+    },
+    {
+      "id": "rappelconso-2026-12-0004",
+      "source": "RappelConso",
+      "date": "2026-12-02",
+      "title": {
+        "en": "mélange salade la croquante 125g daco bello",
+        "fr": "mélange salade la croquante 125g daco bello",
+        "nl": "mélange salade la croquante 125g daco bello"
+      },
+      "description": {
+        "en": "présence de pesticides à une teneur supérieure à la règlementation en vigueur. - dépassement des limites autorisées de pesticides",
+        "fr": "présence de pesticides à une teneur supérieure à la règlementation en vigueur. - dépassement des limites autorisées de pesticides",
+        "nl": "présence de pesticides à une teneur supérieure à la règlementation en vigueur. - dépassement des limites autorisées de pesticides"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24229/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "medium",
+      "audience": "general",
+      "hazardTypes": [
+        "chemical"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "chemical"
+    },
+    {
+      "id": "cfia-83032",
+      "source": "CFIA",
+      "date": "2026-12-01",
+      "title": {
+        "en": "Farm Boy brand Vegan Tikka Masala recalled due  to undeclared peanut and sesame",
+        "fr": "Farm Boy brand Vegan Tikka Masala recalled due  to undeclared peanut and sesame",
+        "nl": "Farm Boy brand Vegan Tikka Masala recalled due  to undeclared peanut and sesame"
+      },
+      "description": {
+        "en": "Peanut - Sesame seeds",
+        "fr": "Peanut - Sesame seeds",
+        "nl": "Peanut - Sesame seeds"
+      },
+      "url": "https://recalls-rappels.canada.ca/en/alert-recall/farm-boy-brand-vegan-tikka-masala-recalled-due-undeclared-peanut-and-sesame",
+      "countries": [
+        "CA"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "medium",
+      "audience": "general",
+      "hazardTypes": [
+        "allergen"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "allergen"
+    },
+    {
+      "id": "rappelconso-2026-11-0212",
+      "source": "RappelConso",
+      "date": "2026-12-01",
+      "title": {
+        "en": "émincés de poulet façon kebab 400g",
+        "fr": "émincés de poulet façon kebab 400g",
+        "nl": "émincés de poulet façon kebab 400g"
+      },
+      "description": {
+        "en": "etiquettes en langue étrangère avec présence d’allergènes mentionnés en langue étrangère - anomalie d'étiquetage",
+        "fr": "etiquettes en langue étrangère avec présence d’allergènes mentionnés en langue étrangère - anomalie d'étiquetage",
+        "nl": "etiquettes en langue étrangère avec présence d’allergènes mentionnés en langue étrangère - anomalie d'étiquetage"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24207/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "medium",
+      "audience": "general",
+      "hazardTypes": [
+        "allergen",
+        "labeling"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "allergen"
+    },
+    {
       "id": "rappelconso-2026-11-0218",
       "source": "RappelConso",
       "date": "2026-11-30",
@@ -5682,36 +5829,6 @@
       "pregnancySummaryKey": "allergen"
     },
     {
-      "id": "fda-5df6f332bab5",
-      "source": "FDA",
-      "date": "2026-11-13",
-      "title": {
-        "en": "bioQuad Life Sciences Issues Allergy Alert on Undeclared Milk in OsteoDenx® Dietary Supplement",
-        "fr": "bioQuad Life Sciences Issues Allergy Alert on Undeclared Milk in OsteoDenx® Dietary Supplement",
-        "nl": "bioQuad Life Sciences Issues Allergy Alert on Undeclared Milk in OsteoDenx® Dietary Supplement"
-      },
-      "description": {
-        "en": "bioQuad Life Sciences of Yorba Linda, California is recalling two lots of OsteoDenx® dietary supplement capsules because they contain undeclared milk. People who have an allergy or severe sensitivity to milk run the risk of a serious or life-threatening allergic reaction if they consume this product",
-        "fr": "bioQuad Life Sciences of Yorba Linda, California is recalling two lots of OsteoDenx® dietary supplement capsules because they contain undeclared milk. People who have an allergy or severe sensitivity to milk run the risk of a serious or life-threatening allergic reaction if they consume this product",
-        "nl": "bioQuad Life Sciences of Yorba Linda, California is recalling two lots of OsteoDenx® dietary supplement capsules because they contain undeclared milk. People who have an allergy or severe sensitivity to milk run the risk of a serious or life-threatening allergic reaction if they consume this product"
-      },
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/bioquad-life-sciences-issues-allergy-alert-undeclared-milk-osteodenxr-dietary-supplement",
-      "countries": [
-        "US"
-      ],
-      "foodGroups": [
-        "dairy",
-        "plant"
-      ],
-      "pregnancyRelevance": "medium",
-      "audience": "general",
-      "hazardTypes": [
-        "allergen"
-      ],
-      "dietRelevant": true,
-      "pregnancySummaryKey": "allergen"
-    },
-    {
       "id": "fsa-FSA-AA-53-2026",
       "source": "FSA",
       "date": "2026-11-13",
@@ -5732,6 +5849,36 @@
       "foodGroups": [
         "meat",
         "dairy"
+      ],
+      "pregnancyRelevance": "medium",
+      "audience": "general",
+      "hazardTypes": [
+        "allergen"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "allergen"
+    },
+    {
+      "id": "fda-5df6f332bab5",
+      "source": "FDA",
+      "date": "2026-11-13",
+      "title": {
+        "en": "bioQuad Life Sciences Issues Allergy Alert on Undeclared Milk in OsteoDenx® Dietary Supplement",
+        "fr": "bioQuad Life Sciences Issues Allergy Alert on Undeclared Milk in OsteoDenx® Dietary Supplement",
+        "nl": "bioQuad Life Sciences Issues Allergy Alert on Undeclared Milk in OsteoDenx® Dietary Supplement"
+      },
+      "description": {
+        "en": "bioQuad Life Sciences of Yorba Linda, California is recalling two lots of OsteoDenx® dietary supplement capsules because they contain undeclared milk. People who have an allergy or severe sensitivity to milk run the risk of a serious or life-threatening allergic reaction if they consume this product",
+        "fr": "bioQuad Life Sciences of Yorba Linda, California is recalling two lots of OsteoDenx® dietary supplement capsules because they contain undeclared milk. People who have an allergy or severe sensitivity to milk run the risk of a serious or life-threatening allergic reaction if they consume this product",
+        "nl": "bioQuad Life Sciences of Yorba Linda, California is recalling two lots of OsteoDenx® dietary supplement capsules because they contain undeclared milk. People who have an allergy or severe sensitivity to milk run the risk of a serious or life-threatening allergic reaction if they consume this product"
+      },
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/bioquad-life-sciences-issues-allergy-alert-undeclared-milk-osteodenxr-dietary-supplement",
+      "countries": [
+        "US"
+      ],
+      "foodGroups": [
+        "dairy",
+        "plant"
       ],
       "pregnancyRelevance": "medium",
       "audience": "general",
@@ -7625,65 +7772,117 @@
       "pregnancySummaryKey": "allergen"
     },
     {
-      "id": "nvwa-anse-risotto-familieverpakking",
-      "source": "NVWA",
-      "date": "2026-09-03",
+      "id": "rappelconso-2026-12-0017",
+      "source": "RappelConso",
+      "date": "2026-12-02",
       "title": {
-        "en": "Veiligheidswaarschuwing Knorr Wereldgerechten Italiaanse risotto familieverpakking (allergenen)",
-        "fr": "Veiligheidswaarschuwing Knorr Wereldgerechten Italiaanse risotto familieverpakking (allergenen)",
-        "nl": "Veiligheidswaarschuwing Knorr Wereldgerechten Italiaanse risotto familieverpakking (allergenen)"
+        "en": "filet de saumon sous vide",
+        "fr": "filet de saumon sous vide",
+        "nl": "filet de saumon sous vide"
       },
       "description": {
-        "en": "Unilever waarschuwt voor sommige verpakkingen van Knorr Wereldgerechten Italiaanse risotto. In deze verpakkingen zit per ongeluk de kruidenmix van Knorr Chicken Madras XXL maaltijdkit. Deze kruidenmix bevat het allergeen schaaldieren, maar dit...",
-        "fr": "Unilever waarschuwt voor sommige verpakkingen van Knorr Wereldgerechten Italiaanse risotto. In deze verpakkingen zit per ongeluk de kruidenmix van Knorr Chicken Madras XXL maaltijdkit. Deze kruidenmix bevat het allergeen schaaldieren, maar dit...",
-        "nl": "Unilever waarschuwt voor sommige verpakkingen van Knorr Wereldgerechten Italiaanse risotto. In deze verpakkingen zit per ongeluk de kruidenmix van Knorr Chicken Madras XXL maaltijdkit. Deze kruidenmix bevat het allergeen schaaldieren, maar dit..."
+        "en": "erreur de dlc (le produit a été étiqueté avec une dlc au 29/12/2026 au lieu du 04/12/202) - anomalie d'étiquetage",
+        "fr": "erreur de dlc (le produit a été étiqueté avec une dlc au 29/12/2026 au lieu du 04/12/202) - anomalie d'étiquetage",
+        "nl": "erreur de dlc (le produit a été étiqueté avec une dlc au 29/12/2026 au lieu du 04/12/202) - anomalie d'étiquetage"
       },
-      "url": "https://www.nvwa.nl/actueel/nieuws/2026/09/03/veiligheidswaarschuwing-knorr-wereldgerechten-italiaanse-risotto-familieverpakking",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24244/interne",
       "countries": [
-        "NL",
-        "BE"
+        "FR"
+      ],
+      "foodGroups": [
+        "fish"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [
+        "labeling"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "labeling"
+    },
+    {
+      "id": "rappelconso-2026-12-0020",
+      "source": "RappelConso",
+      "date": "2026-12-02",
+      "title": {
+        "en": "tartinable ¤lentilles cuisinées à la graisse de canard et lardons¤pois chiches cuisinés à la provençale¤pois chiches cuisinées sauce colombo",
+        "fr": "tartinable ¤lentilles cuisinées à la graisse de canard et lardons¤pois chiches cuisinés à la provençale¤pois chiches cuisinées sauce colombo",
+        "nl": "tartinable ¤lentilles cuisinées à la graisse de canard et lardons¤pois chiches cuisinés à la provençale¤pois chiches cuisinées sauce colombo"
+      },
+      "description": {
+        "en": "l'appertisation ou la pasteurisation par l'établissement  délices de sologne  représenté par mr nicolas valleye est non conforment à la réglementation en vigueur. - clostridium botulinum (agent responsable du botulisme)|autres contaminants biologiques",
+        "fr": "l'appertisation ou la pasteurisation par l'établissement  délices de sologne  représenté par mr nicolas valleye est non conforment à la réglementation en vigueur. - clostridium botulinum (agent responsable du botulisme)|autres contaminants biologiques",
+        "nl": "l'appertisation ou la pasteurisation par l'établissement  délices de sologne  représenté par mr nicolas valleye est non conforment à la réglementation en vigueur. - clostridium botulinum (agent responsable du botulisme)|autres contaminants biologiques"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24247/interne",
+      "countries": [
+        "FR"
       ],
       "foodGroups": [
         "meat",
-        "fish",
         "plant"
       ],
-      "pregnancyRelevance": "medium",
+      "pregnancyRelevance": "low",
       "audience": "general",
-      "hazardTypes": [
-        "allergen"
-      ],
+      "hazardTypes": [],
       "dietRelevant": true,
-      "pregnancySummaryKey": "allergen"
+      "pregnancySummaryKey": "general"
     },
     {
-      "id": "fsa-FSA-AA-42-2026",
-      "source": "FSA",
-      "date": "2026-09-03",
+      "id": "rappelconso-2026-12-0011",
+      "source": "RappelConso",
+      "date": "2026-12-02",
       "title": {
-        "en": "Tesco recalls Tesco Finest Caesar & Smoked Bacon Coleslaw because of undeclared mustard",
-        "fr": "Tesco recalls Tesco Finest Caesar & Smoked Bacon Coleslaw because of undeclared mustard",
-        "nl": "Tesco recalls Tesco Finest Caesar & Smoked Bacon Coleslaw because of undeclared mustard"
+        "en": "tartinable ¤lentilles cuisinées à la graisse de canard et lardons¤pois chiches cuisinés à la provençale¤pois chiches cuisinées sauce colombo",
+        "fr": "tartinable ¤lentilles cuisinées à la graisse de canard et lardons¤pois chiches cuisinés à la provençale¤pois chiches cuisinées sauce colombo",
+        "nl": "tartinable ¤lentilles cuisinées à la graisse de canard et lardons¤pois chiches cuisinés à la provençale¤pois chiches cuisinées sauce colombo"
       },
       "description": {
-        "en": "Mustard\nThis product contains mustard making it a possible health risk for anyone with an allergy to mustard.",
-        "fr": "Mustard\nThis product contains mustard making it a possible health risk for anyone with an allergy to mustard.",
-        "nl": "Mustard\nThis product contains mustard making it a possible health risk for anyone with an allergy to mustard."
+        "en": "l'appertisation ou la pasteurisation par l'établissement  délices de sologne  représenté par mr nicolas valleye est non conforment à la réglementation en vigueur. - clostridium botulinum (agent responsable du botulisme)|autres contaminants biologiques",
+        "fr": "l'appertisation ou la pasteurisation par l'établissement  délices de sologne  représenté par mr nicolas valleye est non conforment à la réglementation en vigueur. - clostridium botulinum (agent responsable du botulisme)|autres contaminants biologiques",
+        "nl": "l'appertisation ou la pasteurisation par l'établissement  délices de sologne  représenté par mr nicolas valleye est non conforment à la réglementation en vigueur. - clostridium botulinum (agent responsable du botulisme)|autres contaminants biologiques"
       },
-      "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-42-2026",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24236/interne",
       "countries": [
-        "GB"
+        "FR"
       ],
       "foodGroups": [
-        "meat"
+        "meat",
+        "plant"
       ],
-      "pregnancyRelevance": "medium",
+      "pregnancyRelevance": "low",
       "audience": "general",
-      "hazardTypes": [
-        "allergen"
-      ],
+      "hazardTypes": [],
       "dietRelevant": true,
-      "pregnancySummaryKey": "allergen"
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "favv-rappel-de-tom-co",
+      "source": "FAVV",
+      "date": "2026-12-02",
+      "title": {
+        "en": "Rappel de Tom & Co | Agence fédérale pour la sécurité de la chaîne alimentaire",
+        "fr": "Rappel de Tom & Co | Agence fédérale pour la sécurité de la chaîne alimentaire",
+        "nl": "Rappel de Tom & Co | Agence fédérale pour la sécurité de la chaîne alimentaire"
+      },
+      "description": {
+        "en": "En accord avec l’AFSCA, la société Tom & Co retire le produit « ALL SEASONS MIX » (3,5 KG) de la marque GOOD de la vente et le rappelle auprès des consommateurs en raison de dépassement de la présence de graines d'ambrosie. Tom & Co demande à ses clients de ne pas utiliser ce produit et de le ramener au point de vente dans lequel il a été acheté, où il leur sera remboursé. Description du produit :",
+        "fr": "En accord avec l’AFSCA, la société Tom & Co retire le produit « ALL SEASONS MIX » (3,5 KG) de la marque GOOD de la vente et le rappelle auprès des consommateurs en raison de dépassement de la présence de graines d'ambrosie. Tom & Co demande à ses clients de ne pas utiliser ce produit et de le ramener au point de vente dans lequel il a été acheté, où il leur sera remboursé. Description du produit :",
+        "nl": "En accord avec l’AFSCA, la société Tom & Co retire le produit « ALL SEASONS MIX » (3,5 KG) de la marque GOOD de la vente et le rappelle auprès des consommateurs en raison de dépassement de la présence de graines d'ambrosie. Tom & Co demande à ses clients de ne pas utiliser ce produit et de le ramener au point de vente dans lequel il a été acheté, où il leur sera remboursé. Description du produit :"
+      },
+      "url": "https://favv-afsca.be/fr/produits/rappel-de-tom-co",
+      "countries": [
+        "BE"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "foodGroups": [],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": false,
+      "pregnancySummaryKey": "general"
     },
     {
       "id": "rappelconso-2026-11-0226",
