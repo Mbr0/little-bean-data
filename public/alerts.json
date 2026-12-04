@@ -1,6 +1,93 @@
 {
-  "generated": "2026-12-03T05:46:28.698Z",
+  "generated": "2026-12-04T06:28:23.941Z",
   "alerts": [
+    {
+      "id": "rappelconso-2026-12-0028",
+      "source": "RappelConso",
+      "date": "2026-12-03",
+      "title": {
+        "en": "buchette cendree 150gr",
+        "fr": "buchette cendree 150gr",
+        "nl": "buchette cendree 150gr"
+      },
+      "description": {
+        "en": "presence listeria monocytogenes - listeria monocytogenes (agent responsable de la listériose)",
+        "fr": "presence listeria monocytogenes - listeria monocytogenes (agent responsable de la listériose)",
+        "nl": "presence listeria monocytogenes - listeria monocytogenes (agent responsable de la listériose)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24255/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "dairy"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "microbial"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "listeria"
+    },
+    {
+      "id": "rappelconso-2026-12-0010",
+      "source": "RappelConso",
+      "date": "2026-12-03",
+      "title": {
+        "en": "roulade pistache fe barquette sous atmosphère protectrice",
+        "fr": "roulade pistache fe barquette sous atmosphère protectrice",
+        "nl": "roulade pistache fe barquette sous atmosphère protectrice"
+      },
+      "description": {
+        "en": "aflatoxine b1 sur pistaches - rappel suite alerte rasff relayée par ddpp - aflatoxines",
+        "fr": "aflatoxine b1 sur pistaches - rappel suite alerte rasff relayée par ddpp - aflatoxines",
+        "nl": "aflatoxine b1 sur pistaches - rappel suite alerte rasff relayée par ddpp - aflatoxines"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24235/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "chemical"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "chemical"
+    },
+    {
+      "id": "rappelconso-2026-12-0019",
+      "source": "RappelConso",
+      "date": "2026-12-03",
+      "title": {
+        "en": "jambon cuit",
+        "fr": "jambon cuit",
+        "nl": "jambon cuit"
+      },
+      "description": {
+        "en": "mise en évidence de la présence de listeria monocytogenes - listeria monocytogenes (agent responsable de la listériose)",
+        "fr": "mise en évidence de la présence de listeria monocytogenes - listeria monocytogenes (agent responsable de la listériose)",
+        "nl": "mise en évidence de la présence de listeria monocytogenes - listeria monocytogenes (agent responsable de la listériose)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24246/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "microbial"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "listeria"
+    },
     {
       "id": "rappelconso-2026-11-0220",
       "source": "RappelConso",
@@ -261,6 +348,67 @@
       "pregnancySummaryKey": "chemical"
     },
     {
+      "id": "favv-erugroeping-van-coprospect-srl",
+      "source": "FAVV",
+      "date": "2026-11-26",
+      "title": {
+        "en": "Terugroeping van Coprospect SRL | Federaal Agentschap voor de veiligheid van de voedselketen",
+        "fr": "Terugroeping van Coprospect SRL | Federaal Agentschap voor de veiligheid van de voedselketen",
+        "nl": "Terugroeping van Coprospect SRL | Federaal Agentschap voor de veiligheid van de voedselketen"
+      },
+      "description": {
+        "en": "In overleg met het FAVV haalt het bedrijf Coprospect SRL de eieren “vrije uitloop” van het merk Othentique uit de verkoop en roept ze terug van bij de consumenten wegens de mogelijke aanwezigheid van Salmonella. Coprospect SRLvraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het is gekocht, waar ze een terugbetaling zullen ontvangen.",
+        "fr": "In overleg met het FAVV haalt het bedrijf Coprospect SRL de eieren “vrije uitloop” van het merk Othentique uit de verkoop en roept ze terug van bij de consumenten wegens de mogelijke aanwezigheid van Salmonella. Coprospect SRLvraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het is gekocht, waar ze een terugbetaling zullen ontvangen.",
+        "nl": "In overleg met het FAVV haalt het bedrijf Coprospect SRL de eieren “vrije uitloop” van het merk Othentique uit de verkoop en roept ze terug van bij de consumenten wegens de mogelijke aanwezigheid van Salmonella. Coprospect SRLvraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het is gekocht, waar ze een terugbetaling zullen ontvangen."
+      },
+      "url": "https://favv-afsca.be/nl/producten/terugroeping-van-coprospect-srl",
+      "countries": [
+        "BE"
+      ],
+      "languages": [
+        "nl"
+      ],
+      "foodGroups": [
+        "egg"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "microbial"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "salmonella"
+    },
+    {
+      "id": "fda-6a3baf36d76c",
+      "source": "FDA",
+      "date": "2026-11-26",
+      "title": {
+        "en": "OCPP, LLC. voluntarily removes OC Raw Freeze Dried Chicken Hearts from the market because of potential health risk.",
+        "fr": "OCPP, LLC. voluntarily removes OC Raw Freeze Dried Chicken Hearts from the market because of potential health risk.",
+        "nl": "OCPP, LLC. voluntarily removes OC Raw Freeze Dried Chicken Hearts from the market because of potential health risk."
+      },
+      "description": {
+        "en": "OCPP, LLC of Corona, California is removing from the market 144 lbs. of Freeze Dried Chicken\nHearts because it has the potential to be contaminated with Salmonella. Salmonella can affect\nanimals eating the products and there is risk to humans from handling contaminated pet products",
+        "fr": "OCPP, LLC of Corona, California is removing from the market 144 lbs. of Freeze Dried Chicken\nHearts because it has the potential to be contaminated with Salmonella. Salmonella can affect\nanimals eating the products and there is risk to humans from handling contaminated pet products",
+        "nl": "OCPP, LLC of Corona, California is removing from the market 144 lbs. of Freeze Dried Chicken\nHearts because it has the potential to be contaminated with Salmonella. Salmonella can affect\nanimals eating the products and there is risk to humans from handling contaminated pet products"
+      },
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-potential-health-risk",
+      "countries": [
+        "US"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "microbial"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "salmonella"
+    },
+    {
       "id": "rappelconso-2026-11-0201",
       "source": "RappelConso",
       "date": "2026-11-26",
@@ -404,67 +552,6 @@
       ],
       "dietRelevant": true,
       "pregnancySummaryKey": "listeria"
-    },
-    {
-      "id": "favv-erugroeping-van-coprospect-srl",
-      "source": "FAVV",
-      "date": "2026-11-26",
-      "title": {
-        "en": "Terugroeping van Coprospect SRL | Federaal Agentschap voor de veiligheid van de voedselketen",
-        "fr": "Terugroeping van Coprospect SRL | Federaal Agentschap voor de veiligheid van de voedselketen",
-        "nl": "Terugroeping van Coprospect SRL | Federaal Agentschap voor de veiligheid van de voedselketen"
-      },
-      "description": {
-        "en": "In overleg met het FAVV haalt het bedrijf Coprospect SRL de eieren “vrije uitloop” van het merk Othentique uit de verkoop en roept ze terug van bij de consumenten wegens de mogelijke aanwezigheid van Salmonella. Coprospect SRLvraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het is gekocht, waar ze een terugbetaling zullen ontvangen.",
-        "fr": "In overleg met het FAVV haalt het bedrijf Coprospect SRL de eieren “vrije uitloop” van het merk Othentique uit de verkoop en roept ze terug van bij de consumenten wegens de mogelijke aanwezigheid van Salmonella. Coprospect SRLvraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het is gekocht, waar ze een terugbetaling zullen ontvangen.",
-        "nl": "In overleg met het FAVV haalt het bedrijf Coprospect SRL de eieren “vrije uitloop” van het merk Othentique uit de verkoop en roept ze terug van bij de consumenten wegens de mogelijke aanwezigheid van Salmonella. Coprospect SRLvraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het is gekocht, waar ze een terugbetaling zullen ontvangen."
-      },
-      "url": "https://favv-afsca.be/nl/producten/terugroeping-van-coprospect-srl",
-      "countries": [
-        "BE"
-      ],
-      "languages": [
-        "nl"
-      ],
-      "foodGroups": [
-        "egg"
-      ],
-      "pregnancyRelevance": "high",
-      "audience": "pregnant_adult",
-      "hazardTypes": [
-        "microbial"
-      ],
-      "dietRelevant": true,
-      "pregnancySummaryKey": "salmonella"
-    },
-    {
-      "id": "fda-6a3baf36d76c",
-      "source": "FDA",
-      "date": "2026-11-26",
-      "title": {
-        "en": "OCPP, LLC. voluntarily removes OC Raw Freeze Dried Chicken Hearts from the market because of potential health risk.",
-        "fr": "OCPP, LLC. voluntarily removes OC Raw Freeze Dried Chicken Hearts from the market because of potential health risk.",
-        "nl": "OCPP, LLC. voluntarily removes OC Raw Freeze Dried Chicken Hearts from the market because of potential health risk."
-      },
-      "description": {
-        "en": "OCPP, LLC of Corona, California is removing from the market 144 lbs. of Freeze Dried Chicken\nHearts because it has the potential to be contaminated with Salmonella. Salmonella can affect\nanimals eating the products and there is risk to humans from handling contaminated pet products",
-        "fr": "OCPP, LLC of Corona, California is removing from the market 144 lbs. of Freeze Dried Chicken\nHearts because it has the potential to be contaminated with Salmonella. Salmonella can affect\nanimals eating the products and there is risk to humans from handling contaminated pet products",
-        "nl": "OCPP, LLC of Corona, California is removing from the market 144 lbs. of Freeze Dried Chicken\nHearts because it has the potential to be contaminated with Salmonella. Salmonella can affect\nanimals eating the products and there is risk to humans from handling contaminated pet products"
-      },
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-potential-health-risk",
-      "countries": [
-        "US"
-      ],
-      "foodGroups": [
-        "meat"
-      ],
-      "pregnancyRelevance": "high",
-      "audience": "pregnant_adult",
-      "hazardTypes": [
-        "microbial"
-      ],
-      "dietRelevant": true,
-      "pregnancySummaryKey": "salmonella"
     },
     {
       "id": "cfia-82999",
@@ -5066,63 +5153,33 @@
       "pregnancySummaryKey": "microbial"
     },
     {
-      "id": "cfia-78239",
-      "source": "CFIA",
-      "date": "2026-09-04",
+      "id": "fsa-FSA-AA-54-2026-update-1",
+      "source": "FSA",
+      "date": "2026-12-03",
       "title": {
-        "en": "Various pistachios and pistachio-containing products recalled due to Salmonella",
-        "fr": "Various pistachios and pistachio-containing products recalled due to Salmonella",
-        "nl": "Various pistachios and pistachio-containing products recalled due to Salmonella"
+        "en": "Update 1 - Healthy Fit recalls Vegan Protein Bar Hazelnut Nougat because of undeclared peanuts",
+        "fr": "Update 1 - Healthy Fit recalls Vegan Protein Bar Hazelnut Nougat because of undeclared peanuts",
+        "nl": "Update 1 - Healthy Fit recalls Vegan Protein Bar Hazelnut Nougat because of undeclared peanuts"
       },
       "description": {
-        "en": "Salmonella",
-        "fr": "Salmonella",
-        "nl": "Salmonella"
+        "en": "Peanuts\nThis product contains peanuts making it a possible health risk for anyone with an allergy to peanuts.",
+        "fr": "Peanuts\nThis product contains peanuts making it a possible health risk for anyone with an allergy to peanuts.",
+        "nl": "Peanuts\nThis product contains peanuts making it a possible health risk for anyone with an allergy to peanuts."
       },
-      "url": "https://recalls-rappels.canada.ca/en/alert-recall/various-pistachios-and-pistachio-containing-products-recalled-due-salmonella-5",
+      "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-1",
       "countries": [
-        "CA"
+        "GB"
       ],
       "foodGroups": [
-        "dairy"
+        "plant"
       ],
-      "pregnancyRelevance": "high",
-      "audience": "pregnant_adult",
+      "pregnancyRelevance": "medium",
+      "audience": "general",
       "hazardTypes": [
-        "microbial"
+        "allergen"
       ],
       "dietRelevant": true,
-      "pregnancySummaryKey": "salmonella"
-    },
-    {
-      "id": "nvwa-wengert-kaas-van-geifertshofen",
-      "source": "NVWA",
-      "date": "2026-09-04",
-      "title": {
-        "en": "Veiligheidswaarschuwing Wengert kaas van Geifertshofen",
-        "fr": "Veiligheidswaarschuwing Wengert kaas van Geifertshofen",
-        "nl": "Veiligheidswaarschuwing Wengert kaas van Geifertshofen"
-      },
-      "description": {
-        "en": "Geifertshofen AG waarschuwt voor hun Wengert kaas. Dit product is tijdens de rijping mogelijk besmet met Listeria. Eet de kaas niet. Zie de website van Odin",
-        "fr": "Geifertshofen AG waarschuwt voor hun Wengert kaas. Dit product is tijdens de rijping mogelijk besmet met Listeria. Eet de kaas niet. Zie de website van Odin",
-        "nl": "Geifertshofen AG waarschuwt voor hun Wengert kaas. Dit product is tijdens de rijping mogelijk besmet met Listeria. Eet de kaas niet. Zie de website van Odin"
-      },
-      "url": "https://www.nvwa.nl/actueel/nieuws/2026/09/04/veiligheidswaarschuwing-wengert-kaas-van-geifertshofen",
-      "countries": [
-        "NL",
-        "BE"
-      ],
-      "foodGroups": [
-        "dairy"
-      ],
-      "pregnancyRelevance": "high",
-      "audience": "pregnant_adult",
-      "hazardTypes": [
-        "microbial"
-      ],
-      "dietRelevant": true,
-      "pregnancySummaryKey": "listeria"
+      "pregnancySummaryKey": "allergen"
     },
     {
       "id": "rappelconso-2026-12-0014",
@@ -5459,9 +5516,9 @@
         "nl": "Veiligheidswaarschuwing Healthy Fit Vegan proteïne reep hazelnoot nougat (allergenen)"
       },
       "description": {
-        "en": "Lidl waarschuwt voor Healthy Fit Vegan proteïne reep hazelnoot nougat. Het product bevat pinda's. Dit staat niet op de verpakking vermeld. Eet de reep niet als u allergisch bent voor pinda's.",
-        "fr": "Lidl waarschuwt voor Healthy Fit Vegan proteïne reep hazelnoot nougat. Het product bevat pinda's. Dit staat niet op de verpakking vermeld. Eet de reep niet als u allergisch bent voor pinda's.",
-        "nl": "Lidl waarschuwt voor Healthy Fit Vegan proteïne reep hazelnoot nougat. Het product bevat pinda's. Dit staat niet op de verpakking vermeld. Eet de reep niet als u allergisch bent voor pinda's."
+        "en": "Update 3 december 2026: De lijst met THT-datums van dit product is uitgebreid. Lidl waarschuwt voor Healthy Fit Vegan proteïne reep hazelnoot nougat. Het product bevat pinda's. Dit staat niet op de verpakking vermeld. Eet de reep niet als u...",
+        "fr": "Update 3 december 2026: De lijst met THT-datums van dit product is uitgebreid. Lidl waarschuwt voor Healthy Fit Vegan proteïne reep hazelnoot nougat. Het product bevat pinda's. Dit staat niet op de verpakking vermeld. Eet de reep niet als u...",
+        "nl": "Update 3 december 2026: De lijst met THT-datums van dit product is uitgebreid. Lidl waarschuwt voor Healthy Fit Vegan proteïne reep hazelnoot nougat. Het product bevat pinda's. Dit staat niet op de verpakking vermeld. Eet de reep niet als u..."
       },
       "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/21/veiligheidswaarschuwing-healthyfit-vegan-protein-bar-hazelnut-nougat",
       "countries": [
@@ -7743,33 +7800,195 @@
       "pregnancySummaryKey": "allergen"
     },
     {
-      "id": "cfia-82597",
-      "source": "CFIA",
-      "date": "2026-09-04",
+      "id": "rappelconso-2026-12-0029",
+      "source": "RappelConso",
+      "date": "2026-12-03",
       "title": {
-        "en": "Ten Ten Dim Sum brand buns and dumplings recalled due to undeclared milk",
-        "fr": "Ten Ten Dim Sum brand buns and dumplings recalled due to undeclared milk",
-        "nl": "Ten Ten Dim Sum brand buns and dumplings recalled due to undeclared milk"
+        "en": "rillette de volailles/rillette de poulet",
+        "fr": "rillette de volailles/rillette de poulet",
+        "nl": "rillette de volailles/rillette de poulet"
       },
       "description": {
-        "en": "Milk",
-        "fr": "Milk",
-        "nl": "Milk"
+        "en": "defaut de maitrise du procédé d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "defaut de maitrise du procédé d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "defaut de maitrise du procédé d'appertisation - clostridium botulinum (agent responsable du botulisme)"
       },
-      "url": "https://recalls-rappels.canada.ca/en/alert-recall/ten-ten-dim-sum-brand-buns-and-dumplings-recalled-due-undeclared-milk",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24256/interne",
       "countries": [
-        "CA"
+        "FR"
       ],
       "foodGroups": [
-        "dairy"
+        "meat"
       ],
-      "pregnancyRelevance": "medium",
+      "pregnancyRelevance": "low",
       "audience": "general",
-      "hazardTypes": [
-        "allergen"
-      ],
+      "hazardTypes": [],
       "dietRelevant": true,
-      "pregnancySummaryKey": "allergen"
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0022",
+      "source": "RappelConso",
+      "date": "2026-12-03",
+      "title": {
+        "en": "rillettes de volailles¤rillettes de poulet roti¤rillette de poulet au foie gras¤rillette pintade",
+        "fr": "rillettes de volailles¤rillettes de poulet roti¤rillette de poulet au foie gras¤rillette pintade",
+        "nl": "rillettes de volailles¤rillettes de poulet roti¤rillette de poulet au foie gras¤rillette pintade"
+      },
+      "description": {
+        "en": "défaut de maitrise du process par le conserveur - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "défaut de maitrise du process par le conserveur - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "défaut de maitrise du process par le conserveur - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24249/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0013",
+      "source": "RappelConso",
+      "date": "2026-12-03",
+      "title": {
+        "en": "marmites de wagyu et légumes / wagyu sauce bolognaise / rillettes de wagyu agrumes / terrines de wagyu cèpes",
+        "fr": "marmites de wagyu et légumes / wagyu sauce bolognaise / rillettes de wagyu agrumes / terrines de wagyu cèpes",
+        "nl": "marmites de wagyu et légumes / wagyu sauce bolognaise / rillettes de wagyu agrumes / terrines de wagyu cèpes"
+      },
+      "description": {
+        "en": "contacté par les services vétérinaires sur un risque alimentaire sur nos produits - autres contaminants biologiques",
+        "fr": "contacté par les services vétérinaires sur un risque alimentaire sur nos produits - autres contaminants biologiques",
+        "nl": "contacté par les services vétérinaires sur un risque alimentaire sur nos produits - autres contaminants biologiques"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24239/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat",
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0023",
+      "source": "RappelConso",
+      "date": "2026-12-03",
+      "title": {
+        "en": "terrine de boeuf aux cèpes¤terrine de boeuf miel châtaigne¤rillette de boeuf",
+        "fr": "terrine de boeuf aux cèpes¤terrine de boeuf miel châtaigne¤rillette de boeuf",
+        "nl": "terrine de boeuf aux cèpes¤terrine de boeuf miel châtaigne¤rillette de boeuf"
+      },
+      "description": {
+        "en": "défaut de maitrise du process par le conserveur - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "défaut de maitrise du process par le conserveur - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "défaut de maitrise du process par le conserveur - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24250/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0015",
+      "source": "RappelConso",
+      "date": "2026-12-03",
+      "title": {
+        "en": "suprême de poulet crème 750gr¤cuisses de poulet sauce chasseur 750gr¤poulet basquaise 750 gr¤suprême de poulet, pomme de terres, champignons 350gr¤poulet riz curry 350gr¤tajine de poulet 350gr",
+        "fr": "suprême de poulet crème 750gr¤cuisses de poulet sauce chasseur 750gr¤poulet basquaise 750 gr¤suprême de poulet, pomme de terres, champignons 350gr¤poulet riz curry 350gr¤tajine de poulet 350gr",
+        "nl": "suprême de poulet crème 750gr¤cuisses de poulet sauce chasseur 750gr¤poulet basquaise 750 gr¤suprême de poulet, pomme de terres, champignons 350gr¤poulet riz curry 350gr¤tajine de poulet 350gr"
+      },
+      "description": {
+        "en": "défaut de maitrise du process par le conserveur - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "défaut de maitrise du process par le conserveur - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "défaut de maitrise du process par le conserveur - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24242/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat",
+        "dairy",
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0016",
+      "source": "RappelConso",
+      "date": "2026-12-03",
+      "title": {
+        "en": "bourguignon de boeuf 750gr¤boeuf à la provençale 750gr¤tripes de boeuf 500 gr¤bolognaise de boeuf 350gr¤fondant de boeuf petit épautre 350gr¤chili con carné 350gr¤saucisses lentilles de boeuf 350gr",
+        "fr": "bourguignon de boeuf 750gr¤boeuf à la provençale 750gr¤tripes de boeuf 500 gr¤bolognaise de boeuf 350gr¤fondant de boeuf petit épautre 350gr¤chili con carné 350gr¤saucisses lentilles de boeuf 350gr",
+        "nl": "bourguignon de boeuf 750gr¤boeuf à la provençale 750gr¤tripes de boeuf 500 gr¤bolognaise de boeuf 350gr¤fondant de boeuf petit épautre 350gr¤chili con carné 350gr¤saucisses lentilles de boeuf 350gr"
+      },
+      "description": {
+        "en": "défaut de maitrise du process par le conserveur - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "défaut de maitrise du process par le conserveur - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "défaut de maitrise du process par le conserveur - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24243/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat",
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "fda-5d5de8c367bf",
+      "source": "FDA",
+      "date": "2026-12-03",
+      "title": {
+        "en": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
+        "fr": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
+        "nl": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk"
+      },
+      "description": {
+        "en": "Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning.\nAmanita muscaria, also known as fly agaric, contains muscimol, ibotenic",
+        "fr": "Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning.\nAmanita muscaria, also known as fly agaric, contains muscimol, ibotenic",
+        "nl": "Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning.\nAmanita muscaria, also known as fly agaric, contains muscimol, ibotenic"
+      },
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+      "countries": [
+        "US"
+      ],
+      "foodGroups": [],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": false,
+      "pregnancySummaryKey": "general"
     },
     {
       "id": "rappelconso-2026-12-0017",
@@ -11642,33 +11861,6 @@
       ],
       "foodGroups": [
         "dairy"
-      ],
-      "pregnancyRelevance": "low",
-      "audience": "general",
-      "hazardTypes": [],
-      "dietRelevant": true,
-      "pregnancySummaryKey": "general"
-    },
-    {
-      "id": "cfia-82603",
-      "source": "CFIA",
-      "date": "2026-09-04",
-      "title": {
-        "en": "Cucina d'Oro brand Pesto recalled due to improperly declared cashew",
-        "fr": "Cucina d'Oro brand Pesto recalled due to improperly declared cashew",
-        "nl": "Cucina d'Oro brand Pesto recalled due to improperly declared cashew"
-      },
-      "description": {
-        "en": "Tree nut",
-        "fr": "Tree nut",
-        "nl": "Tree nut"
-      },
-      "url": "https://recalls-rappels.canada.ca/en/alert-recall/cucina-oro-brand-pesto-recalled-due-improperly-declared-cashew",
-      "countries": [
-        "CA"
-      ],
-      "foodGroups": [
-        "plant"
       ],
       "pregnancyRelevance": "low",
       "audience": "general",
