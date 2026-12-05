@@ -1,6 +1,126 @@
 {
-  "generated": "2026-12-04T06:28:23.941Z",
+  "generated": "2026-12-05T14:48:29.269Z",
   "alerts": [
+    {
+      "id": "rappelconso-2026-12-0049",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "salade équilibre aux lentilles vertes et tofu carte nature",
+        "fr": "salade équilibre aux lentilles vertes et tofu carte nature",
+        "nl": "salade équilibre aux lentilles vertes et tofu carte nature"
+      },
+      "description": {
+        "en": "détection listeria monocytogenes <10 ufc/g - listeria monocytogenes (agent responsable de la listériose)",
+        "fr": "détection listeria monocytogenes <10 ufc/g - listeria monocytogenes (agent responsable de la listériose)",
+        "nl": "détection listeria monocytogenes <10 ufc/g - listeria monocytogenes (agent responsable de la listériose)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24276/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "microbial"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "listeria"
+    },
+    {
+      "id": "rappelconso-2026-12-0047",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "crevettes roses cuites 40/60 vendues en barquette au rayon poissonnerie",
+        "fr": "crevettes roses cuites 40/60 vendues en barquette au rayon poissonnerie",
+        "nl": "crevettes roses cuites 40/60 vendues en barquette au rayon poissonnerie"
+      },
+      "description": {
+        "en": "présence de listeria - listeria monocytogenes (agent responsable de la listériose)",
+        "fr": "présence de listeria - listeria monocytogenes (agent responsable de la listériose)",
+        "nl": "présence de listeria - listeria monocytogenes (agent responsable de la listériose)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24274/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "fish"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "microbial"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "listeria"
+    },
+    {
+      "id": "favv-rappel-de-terra-distribution",
+      "source": "FAVV",
+      "date": "2026-12-04",
+      "title": {
+        "en": "Rappel de Terra Distribution | Agence fédérale pour la sécurité de la chaîne alimentaire",
+        "fr": "Rappel de Terra Distribution | Agence fédérale pour la sécurité de la chaîne alimentaire",
+        "nl": "Rappel de Terra Distribution | Agence fédérale pour la sécurité de la chaîne alimentaire"
+      },
+      "description": {
+        "en": "En accord avec l’AFSCA, la société Terra Distribution retire le produit « stick di salame » de la marque Querceta de la vente et le rappelle auprès des consommateurs en raison de la présence de Listeria monocytogenes. Terra Distribution demande à ses clients de ne pas consommer ce produit et de le ramener au point de vente dans lequel il a été acheté , où il sera remboursé. Description du produit :",
+        "fr": "En accord avec l’AFSCA, la société Terra Distribution retire le produit « stick di salame » de la marque Querceta de la vente et le rappelle auprès des consommateurs en raison de la présence de Listeria monocytogenes. Terra Distribution demande à ses clients de ne pas consommer ce produit et de le ramener au point de vente dans lequel il a été acheté , où il sera remboursé. Description du produit :",
+        "nl": "En accord avec l’AFSCA, la société Terra Distribution retire le produit « stick di salame » de la marque Querceta de la vente et le rappelle auprès des consommateurs en raison de la présence de Listeria monocytogenes. Terra Distribution demande à ses clients de ne pas consommer ce produit et de le ramener au point de vente dans lequel il a été acheté , où il sera remboursé. Description du produit :"
+      },
+      "url": "https://favv-afsca.be/fr/produits/rappel-de-terra-distribution",
+      "countries": [
+        "BE"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "foodGroups": [],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "microbial"
+      ],
+      "dietRelevant": false,
+      "pregnancySummaryKey": "listeria"
+    },
+    {
+      "id": "favv-rappel-de-vander-zijpen-nv",
+      "source": "FAVV",
+      "date": "2026-12-04",
+      "title": {
+        "en": "Rappel de Vander Zijpen NV | Agence fédérale pour la sécurité de la chaîne alimentaire",
+        "fr": "Rappel de Vander Zijpen NV | Agence fédérale pour la sécurité de la chaîne alimentaire",
+        "nl": "Rappel de Vander Zijpen NV | Agence fédérale pour la sécurité de la chaîne alimentaire"
+      },
+      "description": {
+        "en": "En accord avec l’AFSCA, VANDER ZIJPEN NV retire de la vente les légumes pour wok de la marque Le Panier Malin et les rappelle auprès des consommateurs en raison de la présence possible de Listeria monocytogenes. VANDER ZIJPEN NV demande à ses clients de ne pas consommer ces produits et de les ramener au point de vente dans lequel ils ont été achetés, où ils seront remboursés. Description des produits",
+        "fr": "En accord avec l’AFSCA, VANDER ZIJPEN NV retire de la vente les légumes pour wok de la marque Le Panier Malin et les rappelle auprès des consommateurs en raison de la présence possible de Listeria monocytogenes. VANDER ZIJPEN NV demande à ses clients de ne pas consommer ces produits et de les ramener au point de vente dans lequel ils ont été achetés, où ils seront remboursés. Description des produits",
+        "nl": "En accord avec l’AFSCA, VANDER ZIJPEN NV retire de la vente les légumes pour wok de la marque Le Panier Malin et les rappelle auprès des consommateurs en raison de la présence possible de Listeria monocytogenes. VANDER ZIJPEN NV demande à ses clients de ne pas consommer ces produits et de les ramener au point de vente dans lequel ils ont été achetés, où ils seront remboursés. Description des produits"
+      },
+      "url": "https://favv-afsca.be/fr/produits/rappel-de-vander-zijpen-nv",
+      "countries": [
+        "BE"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "microbial"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "listeria"
+    },
     {
       "id": "rappelconso-2026-12-0028",
       "source": "RappelConso",
@@ -5153,6 +5273,64 @@
       "pregnancySummaryKey": "microbial"
     },
     {
+      "id": "fda-665e6703185e",
+      "source": "FDA",
+      "date": "2026-12-04",
+      "title": {
+        "en": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN  AUGASON FARMS VEGETABLE MEDLEY",
+        "fr": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN  AUGASON FARMS VEGETABLE MEDLEY",
+        "nl": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN  AUGASON FARMS VEGETABLE MEDLEY"
+      },
+      "description": {
+        "en": "Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
+        "fr": "Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
+        "nl": "Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products."
+      },
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+      "countries": [
+        "US"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "medium",
+      "audience": "general",
+      "hazardTypes": [
+        "allergen"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "allergen"
+    },
+    {
+      "id": "fsa-FSA-AA-56-2026",
+      "source": "FSA",
+      "date": "2026-12-04",
+      "title": {
+        "en": "Pladis recalls 2 varieties of McVities Penguin Bites Baked Snack Crackers because of undeclared milk",
+        "fr": "Pladis recalls 2 varieties of McVities Penguin Bites Baked Snack Crackers because of undeclared milk",
+        "nl": "Pladis recalls 2 varieties of McVities Penguin Bites Baked Snack Crackers because of undeclared milk"
+      },
+      "description": {
+        "en": "Milk\nThese products contain milk making them a possible health risk for anyone with an allergy or intolerance to milk or milk constituents.",
+        "fr": "Milk\nThese products contain milk making them a possible health risk for anyone with an allergy or intolerance to milk or milk constituents.",
+        "nl": "Milk\nThese products contain milk making them a possible health risk for anyone with an allergy or intolerance to milk or milk constituents."
+      },
+      "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026",
+      "countries": [
+        "GB"
+      ],
+      "foodGroups": [
+        "dairy"
+      ],
+      "pregnancyRelevance": "medium",
+      "audience": "general",
+      "hazardTypes": [
+        "allergen"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "allergen"
+    },
+    {
       "id": "fsa-FSA-AA-54-2026-update-1",
       "source": "FSA",
       "date": "2026-12-03",
@@ -5300,6 +5478,35 @@
       "pregnancySummaryKey": "allergen"
     },
     {
+      "id": "fda-637267c35278",
+      "source": "FDA",
+      "date": "2026-11-30",
+      "title": {
+        "en": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
+        "fr": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
+        "nl": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen"
+      },
+      "description": {
+        "en": "Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
+        "fr": "Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
+        "nl": "Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions"
+      },
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+      "countries": [
+        "US"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "medium",
+      "audience": "general",
+      "hazardTypes": [
+        "allergen"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "allergen"
+    },
+    {
       "id": "rappelconso-2026-11-0218",
       "source": "RappelConso",
       "date": "2026-11-30",
@@ -5325,35 +5532,6 @@
       "hazardTypes": [
         "allergen",
         "labeling"
-      ],
-      "dietRelevant": true,
-      "pregnancySummaryKey": "allergen"
-    },
-    {
-      "id": "fda-637267c35278",
-      "source": "FDA",
-      "date": "2026-11-30",
-      "title": {
-        "en": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
-        "fr": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
-        "nl": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen"
-      },
-      "description": {
-        "en": "Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
-        "fr": "Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
-        "nl": "Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions"
-      },
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
-      "countries": [
-        "US"
-      ],
-      "foodGroups": [
-        "plant"
-      ],
-      "pregnancyRelevance": "medium",
-      "audience": "general",
-      "hazardTypes": [
-        "allergen"
       ],
       "dietRelevant": true,
       "pregnancySummaryKey": "allergen"
@@ -7770,34 +7948,631 @@
       "pregnancySummaryKey": "allergen"
     },
     {
-      "id": "cfia-82604",
-      "source": "CFIA",
-      "date": "2026-09-05",
+      "id": "rappelconso-2026-12-0073",
+      "source": "RappelConso",
+      "date": "2026-12-04",
       "title": {
-        "en": "Smarter Snacks brand Vegan Protein Puff Chili & Lime Flavored recalled due to undeclared milk",
-        "fr": "Smarter Snacks brand Vegan Protein Puff Chili & Lime Flavored recalled due to undeclared milk",
-        "nl": "Smarter Snacks brand Vegan Protein Puff Chili & Lime Flavored recalled due to undeclared milk"
+        "en": "viandes et abats de bœuf ( hampes, onglets, langues, bavettes, filets)   au rayon boucherie",
+        "fr": "viandes et abats de bœuf ( hampes, onglets, langues, bavettes, filets)   au rayon boucherie",
+        "nl": "viandes et abats de bœuf ( hampes, onglets, langues, bavettes, filets)   au rayon boucherie"
       },
       "description": {
-        "en": "Milk",
-        "fr": "Milk",
-        "nl": "Milk"
+        "en": "suspicion de contaminants - autres contaminants chimiques",
+        "fr": "suspicion de contaminants - autres contaminants chimiques",
+        "nl": "suspicion de contaminants - autres contaminants chimiques"
       },
-      "url": "https://recalls-rappels.canada.ca/en/alert-recall/smarter-snacks-brand-vegan-protein-puff-chili-lime-flavored-recalled-due-undeclared",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24300/interne",
       "countries": [
-        "CA"
+        "FR"
       ],
       "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0069",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "tripes de boeuf",
+        "fr": "tripes de boeuf",
+        "nl": "tripes de boeuf"
+      },
+      "description": {
+        "en": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24296/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0031",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "légumes d'été poêlés et tomates cerises",
+        "fr": "légumes d'été poêlés et tomates cerises",
+        "nl": "légumes d'été poêlés et tomates cerises"
+      },
+      "description": {
+        "en": "defaut maitrise de pasteurisation - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+        "fr": "defaut maitrise de pasteurisation - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+        "nl": "defaut maitrise de pasteurisation - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24258/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0030",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "- poêlée de légumes d'été¤¤",
+        "fr": "- poêlée de légumes d'été¤¤",
+        "nl": "- poêlée de légumes d'été¤¤"
+      },
+      "description": {
+        "en": "défaut maitrise de  pasteurisation - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+        "fr": "défaut maitrise de  pasteurisation - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+        "nl": "défaut maitrise de  pasteurisation - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24257/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0032",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "coulis de tomates aux légumes d'été",
+        "fr": "coulis de tomates aux légumes d'été",
+        "nl": "coulis de tomates aux légumes d'été"
+      },
+      "description": {
+        "en": "défaut maitrise de pasteurisation - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+        "fr": "défaut maitrise de pasteurisation - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+        "nl": "défaut maitrise de pasteurisation - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24259/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0033",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "tomates cerise nature",
+        "fr": "tomates cerise nature",
+        "nl": "tomates cerise nature"
+      },
+      "description": {
+        "en": "défaut maitrise de pasteurisation - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+        "fr": "défaut maitrise de pasteurisation - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+        "nl": "défaut maitrise de pasteurisation - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24260/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0059",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "tete de veau",
+        "fr": "tete de veau",
+        "nl": "tete de veau"
+      },
+      "description": {
+        "en": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24286/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0060",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "cépes de sologne - tartinade de cépes",
+        "fr": "cépes de sologne - tartinade de cépes",
+        "nl": "cépes de sologne - tartinade de cépes"
+      },
+      "description": {
+        "en": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24287/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0057",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "poulet aux écrevisses",
+        "fr": "poulet aux écrevisses",
+        "nl": "poulet aux écrevisses"
+      },
+      "description": {
+        "en": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24284/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0055",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "civet de sanglier - civet de chevreuil - saucisse de sanglier ,lentilles - effiloché de cerf à la royale",
+        "fr": "civet de sanglier - civet de chevreuil - saucisse de sanglier ,lentilles - effiloché de cerf à la royale",
+        "nl": "civet de sanglier - civet de chevreuil - saucisse de sanglier ,lentilles - effiloché de cerf à la royale"
+      },
+      "description": {
+        "en": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24282/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat",
         "dairy",
         "plant"
       ],
-      "pregnancyRelevance": "medium",
+      "pregnancyRelevance": "low",
       "audience": "general",
-      "hazardTypes": [
-        "allergen"
-      ],
+      "hazardTypes": [],
       "dietRelevant": true,
-      "pregnancySummaryKey": "allergen"
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0054",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "rillette de canard colvert aux foie gras - rillette de faisan à l'estragon",
+        "fr": "rillette de canard colvert aux foie gras - rillette de faisan à l'estragon",
+        "nl": "rillette de canard colvert aux foie gras - rillette de faisan à l'estragon"
+      },
+      "description": {
+        "en": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24281/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0050",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "terrine de sanglier - terrine de cerf aux trompettes - terrine de gibier - terrine de canard colvert - terrine de boudin -terrine de campagne aux cépes",
+        "fr": "terrine de sanglier - terrine de cerf aux trompettes - terrine de gibier - terrine de canard colvert - terrine de boudin -terrine de campagne aux cépes",
+        "nl": "terrine de sanglier - terrine de cerf aux trompettes - terrine de gibier - terrine de canard colvert - terrine de boudin -terrine de campagne aux cépes"
+      },
+      "description": {
+        "en": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "defaut de maitrise du processus d'apertisation - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24277/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0026",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "saucisses lentilles",
+        "fr": "saucisses lentilles",
+        "nl": "saucisses lentilles"
+      },
+      "description": {
+        "en": "mauvaise analyse - dépassement de seuils de sécurité",
+        "fr": "mauvaise analyse - dépassement de seuils de sécurité",
+        "nl": "mauvaise analyse - dépassement de seuils de sécurité"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24253/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat",
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0024",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "rillettes de boeuf nature",
+        "fr": "rillettes de boeuf nature",
+        "nl": "rillettes de boeuf nature"
+      },
+      "description": {
+        "en": "mauvaise analyse - dépassement de seuils de sécurité",
+        "fr": "mauvaise analyse - dépassement de seuils de sécurité",
+        "nl": "mauvaise analyse - dépassement de seuils de sécurité"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24251/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0021",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "paté de foie de volaille¤terrine de campagne de volaille¤terrine forestiere de volaille¤terrine thym-citron de volaille¤terrine de pintades aux raisins",
+        "fr": "paté de foie de volaille¤terrine de campagne de volaille¤terrine forestiere de volaille¤terrine thym-citron de volaille¤terrine de pintades aux raisins",
+        "nl": "paté de foie de volaille¤terrine de campagne de volaille¤terrine forestiere de volaille¤terrine thym-citron de volaille¤terrine de pintades aux raisins"
+      },
+      "description": {
+        "en": "défaut de maitrise du process par le conserveur - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "défaut de maitrise du process par le conserveur - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "défaut de maitrise du process par le conserveur - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24248/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0045",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "graisse de canard",
+        "fr": "graisse de canard",
+        "nl": "graisse de canard"
+      },
+      "description": {
+        "en": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24272/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0042",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "foie gras de canard (conserve), foie gras de canard mi-cuit (semi-conserve)",
+        "fr": "foie gras de canard (conserve), foie gras de canard mi-cuit (semi-conserve)",
+        "nl": "foie gras de canard (conserve), foie gras de canard mi-cuit (semi-conserve)"
+      },
+      "description": {
+        "en": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24269/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0040",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "rillons de canard",
+        "fr": "rillons de canard",
+        "nl": "rillons de canard"
+      },
+      "description": {
+        "en": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24267/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0039",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "coq au vin, saucisses de canard aux haricots, saucisses de canard aux lentilles, civet de canard, canard aux morilles, choucroute de canard",
+        "fr": "coq au vin, saucisses de canard aux haricots, saucisses de canard aux lentilles, civet de canard, canard aux morilles, choucroute de canard",
+        "nl": "coq au vin, saucisses de canard aux haricots, saucisses de canard aux lentilles, civet de canard, canard aux morilles, choucroute de canard"
+      },
+      "description": {
+        "en": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24266/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat",
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0037",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "confit de canard aux lentilles, gésiers de canard confits, gésiers et cœurs de canard confits, confit 2 cuisses, confit 2 magrets, confit de canard aux haricots, cassoulet au confit de canard",
+        "fr": "confit de canard aux lentilles, gésiers de canard confits, gésiers et cœurs de canard confits, confit 2 cuisses, confit 2 magrets, confit de canard aux haricots, cassoulet au confit de canard",
+        "nl": "confit de canard aux lentilles, gésiers de canard confits, gésiers et cœurs de canard confits, confit 2 cuisses, confit 2 magrets, confit de canard aux haricots, cassoulet au confit de canard"
+      },
+      "description": {
+        "en": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24264/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat",
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0035",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "terrines de canard au foie gras, terrine de canard au poivre vert, terrine de pintade aux morilles, terrine de foie de volaille",
+        "fr": "terrines de canard au foie gras, terrine de canard au poivre vert, terrine de pintade aux morilles, terrine de foie de volaille",
+        "nl": "terrines de canard au foie gras, terrine de canard au poivre vert, terrine de pintade aux morilles, terrine de foie de volaille"
+      },
+      "description": {
+        "en": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24262/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0034",
+      "source": "RappelConso",
+      "date": "2026-12-04",
+      "title": {
+        "en": "duo de canard, grattons de canard, rillettes de canard au cheverny, rillettes de poulet,",
+        "fr": "duo de canard, grattons de canard, rillettes de canard au cheverny, rillettes de poulet,",
+        "nl": "duo de canard, grattons de canard, rillettes de canard au cheverny, rillettes de poulet,"
+      },
+      "description": {
+        "en": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "fr": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)",
+        "nl": "absence de garantie du process d'appertisation - clostridium botulinum (agent responsable du botulisme)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24261/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "favv-rappel-de-vadigran",
+      "source": "FAVV",
+      "date": "2026-12-04",
+      "title": {
+        "en": "Rappel de Vadigran | Agence fédérale pour la sécurité de la chaîne alimentaire",
+        "fr": "Rappel de Vadigran | Agence fédérale pour la sécurité de la chaîne alimentaire",
+        "nl": "Rappel de Vadigran | Agence fédérale pour la sécurité de la chaîne alimentaire"
+      },
+      "description": {
+        "en": "En concertation avec l'AFSCA, Vadigran retire de la vente le mélange pour oiseaux « Enjoy Nature Basic » (2,5 kg) de la marque Vadigran et le rappelle auprès des consommateurs en raison de la présence de graines d'ambroisie. Les graines d'ambroisie ne présentent aucun risque pour les oiseaux ou les autres animaux. Toutefois, lorsque les graines se dispersent, elles peuvent germer et donner naissance à une plante d'ambroisie. Le pollen de cette plante peut provoquer des réactions allergiques chez certaines personnes.",
+        "fr": "En concertation avec l'AFSCA, Vadigran retire de la vente le mélange pour oiseaux « Enjoy Nature Basic » (2,5 kg) de la marque Vadigran et le rappelle auprès des consommateurs en raison de la présence de graines d'ambroisie. Les graines d'ambroisie ne présentent aucun risque pour les oiseaux ou les autres animaux. Toutefois, lorsque les graines se dispersent, elles peuvent germer et donner naissance à une plante d'ambroisie. Le pollen de cette plante peut provoquer des réactions allergiques chez certaines personnes.",
+        "nl": "En concertation avec l'AFSCA, Vadigran retire de la vente le mélange pour oiseaux « Enjoy Nature Basic » (2,5 kg) de la marque Vadigran et le rappelle auprès des consommateurs en raison de la présence de graines d'ambroisie. Les graines d'ambroisie ne présentent aucun risque pour les oiseaux ou les autres animaux. Toutefois, lorsque les graines se dispersent, elles peuvent germer et donner naissance à une plante d'ambroisie. Le pollen de cette plante peut provoquer des réactions allergiques chez certaines personnes."
+      },
+      "url": "https://favv-afsca.be/fr/produits/rappel-de-vadigran",
+      "countries": [
+        "BE"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "foodGroups": [],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": false,
+      "pregnancySummaryKey": "general"
     },
     {
       "id": "rappelconso-2026-12-0029",
@@ -7991,6 +8766,62 @@
       "pregnancySummaryKey": "general"
     },
     {
+      "id": "cfia-83035",
+      "source": "CFIA",
+      "date": "2026-12-02",
+      "title": {
+        "en": "Prana Organic brand Chia Love Protein Overnight Chia Oats - Blueberry Muffin recalled due to pieces of sharp woody stems",
+        "fr": "Prana Organic brand Chia Love Protein Overnight Chia Oats - Blueberry Muffin recalled due to pieces of sharp woody stems",
+        "nl": "Prana Organic brand Chia Love Protein Overnight Chia Oats - Blueberry Muffin recalled due to pieces of sharp woody stems"
+      },
+      "description": {
+        "en": "Extraneous Material",
+        "fr": "Extraneous Material",
+        "nl": "Extraneous Material"
+      },
+      "url": "https://recalls-rappels.canada.ca/en/alert-recall/prana-organic-brand-chia-love-protein-overnight-chia-oats-blueberry-muffin-recalled",
+      "countries": [
+        "CA"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "cfia-83037",
+      "source": "CFIA",
+      "date": "2026-12-02",
+      "title": {
+        "en": "Green Giant brand Cream Style Corn recalled due to pieces of plastic",
+        "fr": "Green Giant brand Cream Style Corn recalled due to pieces of plastic",
+        "nl": "Green Giant brand Cream Style Corn recalled due to pieces of plastic"
+      },
+      "description": {
+        "en": "Extraneous Material",
+        "fr": "Extraneous Material",
+        "nl": "Extraneous Material"
+      },
+      "url": "https://recalls-rappels.canada.ca/en/alert-recall/green-giant-brand-cream-style-corn-recalled-due-pieces-plastic",
+      "countries": [
+        "CA"
+      ],
+      "foodGroups": [
+        "dairy"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [
+        "physical"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "physical"
+    },
+    {
       "id": "rappelconso-2026-12-0017",
       "source": "RappelConso",
       "date": "2026-12-02",
@@ -8101,6 +8932,34 @@
       "audience": "general",
       "hazardTypes": [],
       "dietRelevant": false,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "nvwa-aprika-gegrilde-groenten-puree",
+      "source": "NVWA",
+      "date": "2026-11-30",
+      "title": {
+        "en": "Veiligheidswaarschuwing Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree",
+        "fr": "Veiligheidswaarschuwing Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree",
+        "nl": "Veiligheidswaarschuwing Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree"
+      },
+      "description": {
+        "en": "Jumbo Supermarkten waarschuwt voor Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree. Op de verpakkingen staat de houdbaarheidsdatum 30-12-2026. De juiste houdbaarheidsdatum is 30-11-2026. Eet de gevulde...",
+        "fr": "Jumbo Supermarkten waarschuwt voor Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree. Op de verpakkingen staat de houdbaarheidsdatum 30-12-2026. De juiste houdbaarheidsdatum is 30-11-2026. Eet de gevulde...",
+        "nl": "Jumbo Supermarkten waarschuwt voor Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree. Op de verpakkingen staat de houdbaarheidsdatum 30-12-2026. De juiste houdbaarheidsdatum is 30-11-2026. Eet de gevulde..."
+      },
+      "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/30/veiligheidswaarschuwing-jumbos-gevulde-paprika-mexicaans-jumbos-gevulde-paprika-gegrilde-groenten-puree",
+      "countries": [
+        "NL",
+        "BE"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
       "pregnancySummaryKey": "general"
     },
     {
@@ -8249,32 +9108,36 @@
       "pregnancySummaryKey": "general"
     },
     {
-      "id": "nvwa-aprika-gegrilde-groenten-puree",
-      "source": "NVWA",
-      "date": "2026-11-30",
+      "id": "favv-rappel-de-biofresh-belgium-6",
+      "source": "FAVV",
+      "date": "2026-11-27",
       "title": {
-        "en": "Veiligheidswaarschuwing Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree",
-        "fr": "Veiligheidswaarschuwing Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree",
-        "nl": "Veiligheidswaarschuwing Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree"
+        "en": "Rappel de Biofresh Belgium | Agence fédérale pour la sécurité de la chaîne alimentaire",
+        "fr": "Rappel de Biofresh Belgium | Agence fédérale pour la sécurité de la chaîne alimentaire",
+        "nl": "Rappel de Biofresh Belgium | Agence fédérale pour la sécurité de la chaîne alimentaire"
       },
       "description": {
-        "en": "Jumbo Supermarkten waarschuwt voor Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree. Op de verpakkingen staat de houdbaarheidsdatum 30-12-2026. De juiste houdbaarheidsdatum is 30-11-2026. Eet de gevulde...",
-        "fr": "Jumbo Supermarkten waarschuwt voor Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree. Op de verpakkingen staat de houdbaarheidsdatum 30-12-2026. De juiste houdbaarheidsdatum is 30-11-2026. Eet de gevulde...",
-        "nl": "Jumbo Supermarkten waarschuwt voor Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groenten puree. Op de verpakkingen staat de houdbaarheidsdatum 30-12-2026. De juiste houdbaarheidsdatum is 30-11-2026. Eet de gevulde..."
+        "en": "En accord avec l’AFSCA, Biofresh Belgium retire le plats « Salade Buddha bowl » (500g), « Salade powerfull pumpkin » (270g) en « Side salade turmeric tango » (245g) de la marque marqt de la vente et le rappelle auprès des consommateurs en raison de la présence de petits morceaux de plastique. Biofresh Belgium demande à ses clients de ne pas consommer ces produits et de les ramener au point de vente dans lequel ils ont été achetés où ils leur seront remboursés. Description du produit",
+        "fr": "En accord avec l’AFSCA, Biofresh Belgium retire le plats « Salade Buddha bowl » (500g), « Salade powerfull pumpkin » (270g) en « Side salade turmeric tango » (245g) de la marque marqt de la vente et le rappelle auprès des consommateurs en raison de la présence de petits morceaux de plastique. Biofresh Belgium demande à ses clients de ne pas consommer ces produits et de les ramener au point de vente dans lequel ils ont été achetés où ils leur seront remboursés. Description du produit",
+        "nl": "En accord avec l’AFSCA, Biofresh Belgium retire le plats « Salade Buddha bowl » (500g), « Salade powerfull pumpkin » (270g) en « Side salade turmeric tango » (245g) de la marque marqt de la vente et le rappelle auprès des consommateurs en raison de la présence de petits morceaux de plastique. Biofresh Belgium demande à ses clients de ne pas consommer ces produits et de les ramener au point de vente dans lequel ils ont été achetés où ils leur seront remboursés. Description du produit"
       },
-      "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/30/veiligheidswaarschuwing-jumbos-gevulde-paprika-mexicaans-jumbos-gevulde-paprika-gegrilde-groenten-puree",
+      "url": "https://favv-afsca.be/fr/produits/rappel-de-biofresh-belgium-6",
       "countries": [
-        "NL",
         "BE"
+      ],
+      "languages": [
+        "fr"
       ],
       "foodGroups": [
         "plant"
       ],
       "pregnancyRelevance": "low",
       "audience": "general",
-      "hazardTypes": [],
+      "hazardTypes": [
+        "physical"
+      ],
       "dietRelevant": true,
-      "pregnancySummaryKey": "general"
+      "pregnancySummaryKey": "physical"
     },
     {
       "id": "rappelconso-2026-11-0215",
@@ -8329,38 +9192,6 @@
       "hazardTypes": [],
       "dietRelevant": true,
       "pregnancySummaryKey": "general"
-    },
-    {
-      "id": "favv-rappel-de-biofresh-belgium-6",
-      "source": "FAVV",
-      "date": "2026-11-27",
-      "title": {
-        "en": "Rappel de Biofresh Belgium | Agence fédérale pour la sécurité de la chaîne alimentaire",
-        "fr": "Rappel de Biofresh Belgium | Agence fédérale pour la sécurité de la chaîne alimentaire",
-        "nl": "Rappel de Biofresh Belgium | Agence fédérale pour la sécurité de la chaîne alimentaire"
-      },
-      "description": {
-        "en": "En accord avec l’AFSCA, Biofresh Belgium retire le plats « Salade Buddha bowl » (500g), « Salade powerfull pumpkin » (270g) en « Side salade turmeric tango » (245g) de la marque marqt de la vente et le rappelle auprès des consommateurs en raison de la présence de petits morceaux de plastique. Biofresh Belgium demande à ses clients de ne pas consommer ces produits et de les ramener au point de vente dans lequel ils ont été achetés où ils leur seront remboursés. Description du produit",
-        "fr": "En accord avec l’AFSCA, Biofresh Belgium retire le plats « Salade Buddha bowl » (500g), « Salade powerfull pumpkin » (270g) en « Side salade turmeric tango » (245g) de la marque marqt de la vente et le rappelle auprès des consommateurs en raison de la présence de petits morceaux de plastique. Biofresh Belgium demande à ses clients de ne pas consommer ces produits et de les ramener au point de vente dans lequel ils ont été achetés où ils leur seront remboursés. Description du produit",
-        "nl": "En accord avec l’AFSCA, Biofresh Belgium retire le plats « Salade Buddha bowl » (500g), « Salade powerfull pumpkin » (270g) en « Side salade turmeric tango » (245g) de la marque marqt de la vente et le rappelle auprès des consommateurs en raison de la présence de petits morceaux de plastique. Biofresh Belgium demande à ses clients de ne pas consommer ces produits et de les ramener au point de vente dans lequel ils ont été achetés où ils leur seront remboursés. Description du produit"
-      },
-      "url": "https://favv-afsca.be/fr/produits/rappel-de-biofresh-belgium-6",
-      "countries": [
-        "BE"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "foodGroups": [
-        "plant"
-      ],
-      "pregnancyRelevance": "low",
-      "audience": "general",
-      "hazardTypes": [
-        "physical"
-      ],
-      "dietRelevant": true,
-      "pregnancySummaryKey": "physical"
     },
     {
       "id": "nvwa-verse-salades-van-marqt-keuken",
@@ -8830,6 +9661,33 @@
       "pregnancySummaryKey": "general"
     },
     {
+      "id": "fda-14c40bf0f3ee",
+      "source": "FDA",
+      "date": "2026-11-19",
+      "title": {
+        "en": "Ridley Block Operations Recalls a Batch of Crystalyx®HE-20% for Beef Cattle and Bison Due to Excess Levels of Non-Protein Nitrogen (NPN)",
+        "fr": "Ridley Block Operations Recalls a Batch of Crystalyx®HE-20% for Beef Cattle and Bison Due to Excess Levels of Non-Protein Nitrogen (NPN)",
+        "nl": "Ridley Block Operations Recalls a Batch of Crystalyx®HE-20% for Beef Cattle and Bison Due to Excess Levels of Non-Protein Nitrogen (NPN)"
+      },
+      "description": {
+        "en": "Mankato, Minn. - Ridley Block Operations is voluntarily recalling one batch of Crystalyx HE-20%. The product has levels of non-protein nitrogen (NPN) from urea that are high enough to cause adverse health effects in cattle, including death.",
+        "fr": "Mankato, Minn. - Ridley Block Operations is voluntarily recalling one batch of Crystalyx HE-20%. The product has levels of non-protein nitrogen (NPN) from urea that are high enough to cause adverse health effects in cattle, including death.",
+        "nl": "Mankato, Minn. - Ridley Block Operations is voluntarily recalling one batch of Crystalyx HE-20%. The product has levels of non-protein nitrogen (NPN) from urea that are high enough to cause adverse health effects in cattle, including death."
+      },
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ridley-block-operations-recalls-batch-crystalyxrhe-20-beef-cattle-and-bison-due-excess-levels-non",
+      "countries": [
+        "US"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
       "id": "favv-rappel-de-albert-heijn-20",
       "source": "FAVV",
       "date": "2026-11-19",
@@ -8861,33 +9719,6 @@
       ],
       "dietRelevant": true,
       "pregnancySummaryKey": "physical"
-    },
-    {
-      "id": "fda-14c40bf0f3ee",
-      "source": "FDA",
-      "date": "2026-11-19",
-      "title": {
-        "en": "Ridley Block Operations Recalls a Batch of Crystalyx®HE-20% for Beef Cattle and Bison Due to Excess Levels of Non-Protein Nitrogen (NPN)",
-        "fr": "Ridley Block Operations Recalls a Batch of Crystalyx®HE-20% for Beef Cattle and Bison Due to Excess Levels of Non-Protein Nitrogen (NPN)",
-        "nl": "Ridley Block Operations Recalls a Batch of Crystalyx®HE-20% for Beef Cattle and Bison Due to Excess Levels of Non-Protein Nitrogen (NPN)"
-      },
-      "description": {
-        "en": "Mankato, Minn. - Ridley Block Operations is voluntarily recalling one batch of Crystalyx HE-20%. The product has levels of non-protein nitrogen (NPN) from urea that are high enough to cause adverse health effects in cattle, including death.",
-        "fr": "Mankato, Minn. - Ridley Block Operations is voluntarily recalling one batch of Crystalyx HE-20%. The product has levels of non-protein nitrogen (NPN) from urea that are high enough to cause adverse health effects in cattle, including death.",
-        "nl": "Mankato, Minn. - Ridley Block Operations is voluntarily recalling one batch of Crystalyx HE-20%. The product has levels of non-protein nitrogen (NPN) from urea that are high enough to cause adverse health effects in cattle, including death."
-      },
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ridley-block-operations-recalls-batch-crystalyxrhe-20-beef-cattle-and-bison-due-excess-levels-non",
-      "countries": [
-        "US"
-      ],
-      "foodGroups": [
-        "meat"
-      ],
-      "pregnancyRelevance": "low",
-      "audience": "general",
-      "hazardTypes": [],
-      "dietRelevant": true,
-      "pregnancySummaryKey": "general"
     },
     {
       "id": "rappelconso-2026-11-0121",
@@ -8969,6 +9800,35 @@
       "pregnancySummaryKey": "labeling"
     },
     {
+      "id": "fda-ae4ba4add183",
+      "source": "FDA",
+      "date": "2026-11-17",
+      "title": {
+        "en": "Fresh & Ready Foods LLC Expands Recall to Include Fresh to You Brand Sausage, Egg & Cheese Biscuit Sandwich and Meals Made in Minutes Brand Biscuit & Sausage Gravy Due to Possible Health Risk",
+        "fr": "Fresh & Ready Foods LLC Expands Recall to Include Fresh to You Brand Sausage, Egg & Cheese Biscuit Sandwich and Meals Made in Minutes Brand Biscuit & Sausage Gravy Due to Possible Health Risk",
+        "nl": "Fresh & Ready Foods LLC Expands Recall to Include Fresh to You Brand Sausage, Egg & Cheese Biscuit Sandwich and Meals Made in Minutes Brand Biscuit & Sausage Gravy Due to Possible Health Risk"
+      },
+      "description": {
+        "en": "LONGVIEW, Texas, November 17, 2026 — Fresh & Ready Foods LLC is expanding its November 8th recall of select Fresh To You Sausage, Egg & Cheese Biscuit Sandwiches to now include the additional products listed below produced at Fresh & Ready’s Longview, Texas facility. This recall is due to the expans",
+        "fr": "LONGVIEW, Texas, November 17, 2026 — Fresh & Ready Foods LLC is expanding its November 8th recall of select Fresh To You Sausage, Egg & Cheese Biscuit Sandwiches to now include the additional products listed below produced at Fresh & Ready’s Longview, Texas facility. This recall is due to the expans",
+        "nl": "LONGVIEW, Texas, November 17, 2026 — Fresh & Ready Foods LLC is expanding its November 8th recall of select Fresh To You Sausage, Egg & Cheese Biscuit Sandwiches to now include the additional products listed below produced at Fresh & Ready’s Longview, Texas facility. This recall is due to the expans"
+      },
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-and",
+      "countries": [
+        "US"
+      ],
+      "foodGroups": [
+        "meat",
+        "dairy",
+        "egg"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
       "id": "favv-terugroeping-van-carrefour-37",
       "source": "FAVV",
       "date": "2026-11-17",
@@ -8997,35 +9857,6 @@
       ],
       "dietRelevant": false,
       "pregnancySummaryKey": "physical"
-    },
-    {
-      "id": "fda-ae4ba4add183",
-      "source": "FDA",
-      "date": "2026-11-17",
-      "title": {
-        "en": "Fresh & Ready Foods LLC Expands Recall to Include Fresh to You Brand Sausage, Egg & Cheese Biscuit Sandwich and Meals Made in Minutes Brand Biscuit & Sausage Gravy Due to Possible Health Risk",
-        "fr": "Fresh & Ready Foods LLC Expands Recall to Include Fresh to You Brand Sausage, Egg & Cheese Biscuit Sandwich and Meals Made in Minutes Brand Biscuit & Sausage Gravy Due to Possible Health Risk",
-        "nl": "Fresh & Ready Foods LLC Expands Recall to Include Fresh to You Brand Sausage, Egg & Cheese Biscuit Sandwich and Meals Made in Minutes Brand Biscuit & Sausage Gravy Due to Possible Health Risk"
-      },
-      "description": {
-        "en": "LONGVIEW, Texas, November 17, 2026 — Fresh & Ready Foods LLC is expanding its November 8th recall of select Fresh To You Sausage, Egg & Cheese Biscuit Sandwiches to now include the additional products listed below produced at Fresh & Ready’s Longview, Texas facility. This recall is due to the expans",
-        "fr": "LONGVIEW, Texas, November 17, 2026 — Fresh & Ready Foods LLC is expanding its November 8th recall of select Fresh To You Sausage, Egg & Cheese Biscuit Sandwiches to now include the additional products listed below produced at Fresh & Ready’s Longview, Texas facility. This recall is due to the expans",
-        "nl": "LONGVIEW, Texas, November 17, 2026 — Fresh & Ready Foods LLC is expanding its November 8th recall of select Fresh To You Sausage, Egg & Cheese Biscuit Sandwiches to now include the additional products listed below produced at Fresh & Ready’s Longview, Texas facility. This recall is due to the expans"
-      },
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-and",
-      "countries": [
-        "US"
-      ],
-      "foodGroups": [
-        "meat",
-        "dairy",
-        "egg"
-      ],
-      "pregnancyRelevance": "low",
-      "audience": "general",
-      "hazardTypes": [],
-      "dietRelevant": true,
-      "pregnancySummaryKey": "general"
     },
     {
       "id": "cfia-82943",
