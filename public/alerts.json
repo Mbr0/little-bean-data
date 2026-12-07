@@ -1,6 +1,64 @@
 {
-  "generated": "2026-12-06T14:46:58.013Z",
+  "generated": "2026-12-07T17:43:06.836Z",
   "alerts": [
+    {
+      "id": "rappelconso-2026-12-0085",
+      "source": "RappelConso",
+      "date": "2026-12-07",
+      "title": {
+        "en": "pavés de saumon herbes & epices 220g",
+        "fr": "pavés de saumon herbes & epices 220g",
+        "nl": "pavés de saumon herbes & epices 220g"
+      },
+      "description": {
+        "en": "détection de listeria monocytogenes dans la matière première - listeria monocytogenes (agent responsable de la listériose)",
+        "fr": "détection de listeria monocytogenes dans la matière première - listeria monocytogenes (agent responsable de la listériose)",
+        "nl": "détection de listeria monocytogenes dans la matière première - listeria monocytogenes (agent responsable de la listériose)"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24313/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "fish"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "microbial"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "listeria"
+    },
+    {
+      "id": "cfia-83051",
+      "source": "CFIA",
+      "date": "2026-12-05",
+      "title": {
+        "en": "Le Fromage au Village Inc. brand \"Fleurs d'ail\" cheese recalled due to Listeria monocytogenes",
+        "fr": "Le Fromage au Village Inc. brand \"Fleurs d'ail\" cheese recalled due to Listeria monocytogenes",
+        "nl": "Le Fromage au Village Inc. brand \"Fleurs d'ail\" cheese recalled due to Listeria monocytogenes"
+      },
+      "description": {
+        "en": "Listeria",
+        "fr": "Listeria",
+        "nl": "Listeria"
+      },
+      "url": "https://recalls-rappels.canada.ca/en/alert-recall/fromage-au-village-inc-brand-fleurs-ail-cheese-recalled-due-listeria-monocytogenes",
+      "countries": [
+        "CA"
+      ],
+      "foodGroups": [
+        "dairy"
+      ],
+      "pregnancyRelevance": "high",
+      "audience": "pregnant_adult",
+      "hazardTypes": [
+        "microbial"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "listeria"
+    },
     {
       "id": "rappelconso-2026-12-0049",
       "source": "RappelConso",
@@ -5273,6 +5331,35 @@
       "pregnancySummaryKey": "microbial"
     },
     {
+      "id": "cfia-82764",
+      "source": "CFIA",
+      "date": "2026-12-04",
+      "title": {
+        "en": "Amrit brand Organic Natural Hing recalled due to undeclared wheat",
+        "fr": "Amrit brand Organic Natural Hing recalled due to undeclared wheat",
+        "nl": "Amrit brand Organic Natural Hing recalled due to undeclared wheat"
+      },
+      "description": {
+        "en": "Wheat - Gluten",
+        "fr": "Wheat - Gluten",
+        "nl": "Wheat - Gluten"
+      },
+      "url": "https://recalls-rappels.canada.ca/en/alert-recall/amrit-brand-organic-natural-hing-recalled-due-undeclared-wheat",
+      "countries": [
+        "CA"
+      ],
+      "foodGroups": [
+        "plant"
+      ],
+      "pregnancyRelevance": "medium",
+      "audience": "general",
+      "hazardTypes": [
+        "allergen"
+      ],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "allergen"
+    },
+    {
       "id": "fda-665e6703185e",
       "source": "FDA",
       "date": "2026-12-04",
@@ -7948,6 +8035,87 @@
       "pregnancySummaryKey": "allergen"
     },
     {
+      "id": "rappelconso-2026-12-0076",
+      "source": "RappelConso",
+      "date": "2026-12-07",
+      "title": {
+        "en": "foie gras de canard entier mi-cuit – bocal en verre 180 g",
+        "fr": "foie gras de canard entier mi-cuit – bocal en verre 180 g",
+        "nl": "foie gras de canard entier mi-cuit – bocal en verre 180 g"
+      },
+      "description": {
+        "en": "suspicion de commercialisation de produits dont la date limite de consommation (dlc) est dépassée - autres contaminants biologiques",
+        "fr": "suspicion de commercialisation de produits dont la date limite de consommation (dlc) est dépassée - autres contaminants biologiques",
+        "nl": "suspicion de commercialisation de produits dont la date limite de consommation (dlc) est dépassée - autres contaminants biologiques"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24304/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "meat"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0065",
+      "source": "RappelConso",
+      "date": "2026-12-07",
+      "title": {
+        "en": "axoa de saumon et thon",
+        "fr": "axoa de saumon et thon",
+        "nl": "axoa de saumon et thon"
+      },
+      "description": {
+        "en": "absence validation de barème - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+        "fr": "absence validation de barème - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+        "nl": "absence validation de barème - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24292/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "fish"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
+      "id": "rappelconso-2026-12-0063",
+      "source": "RappelConso",
+      "date": "2026-12-07",
+      "title": {
+        "en": "soupe de poisson fumé",
+        "fr": "soupe de poisson fumé",
+        "nl": "soupe de poisson fumé"
+      },
+      "description": {
+        "en": "absence validation de barème - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+        "fr": "absence validation de barème - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+        "nl": "absence validation de barème - défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement"
+      },
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24290/interne",
+      "countries": [
+        "FR"
+      ],
+      "foodGroups": [
+        "fish"
+      ],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": true,
+      "pregnancySummaryKey": "general"
+    },
+    {
       "id": "rappelconso-2026-12-0073",
       "source": "RappelConso",
       "date": "2026-12-04",
@@ -8629,6 +8797,31 @@
       "pregnancySummaryKey": "general"
     },
     {
+      "id": "fda-5d5de8c367bf",
+      "source": "FDA",
+      "date": "2026-12-03",
+      "title": {
+        "en": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
+        "fr": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
+        "nl": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk"
+      },
+      "description": {
+        "en": "Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning.\nAmanita muscaria, also known as fly agaric, contains muscimol, ibotenic",
+        "fr": "Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning.\nAmanita muscaria, also known as fly agaric, contains muscimol, ibotenic",
+        "nl": "Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning.\nAmanita muscaria, also known as fly agaric, contains muscimol, ibotenic"
+      },
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+      "countries": [
+        "US"
+      ],
+      "foodGroups": [],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": false,
+      "pregnancySummaryKey": "general"
+    },
+    {
       "id": "rappelconso-2026-12-0013",
       "source": "RappelConso",
       "date": "2026-12-03",
@@ -8741,31 +8934,6 @@
       "pregnancySummaryKey": "general"
     },
     {
-      "id": "fda-5d5de8c367bf",
-      "source": "FDA",
-      "date": "2026-12-03",
-      "title": {
-        "en": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
-        "fr": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
-        "nl": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk"
-      },
-      "description": {
-        "en": "Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning.\nAmanita muscaria, also known as fly agaric, contains muscimol, ibotenic",
-        "fr": "Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning.\nAmanita muscaria, also known as fly agaric, contains muscimol, ibotenic",
-        "nl": "Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning.\nAmanita muscaria, also known as fly agaric, contains muscimol, ibotenic"
-      },
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
-      "countries": [
-        "US"
-      ],
-      "foodGroups": [],
-      "pregnancyRelevance": "low",
-      "audience": "general",
-      "hazardTypes": [],
-      "dietRelevant": false,
-      "pregnancySummaryKey": "general"
-    },
-    {
       "id": "cfia-83035",
       "source": "CFIA",
       "date": "2026-12-02",
@@ -8820,6 +8988,34 @@
       ],
       "dietRelevant": true,
       "pregnancySummaryKey": "physical"
+    },
+    {
+      "id": "favv-rappel-de-tom-co",
+      "source": "FAVV",
+      "date": "2026-12-02",
+      "title": {
+        "en": "Rappel de Tom & Co | Agence fédérale pour la sécurité de la chaîne alimentaire",
+        "fr": "Rappel de Tom & Co | Agence fédérale pour la sécurité de la chaîne alimentaire",
+        "nl": "Rappel de Tom & Co | Agence fédérale pour la sécurité de la chaîne alimentaire"
+      },
+      "description": {
+        "en": "En accord avec l’AFSCA, la société Tom & Co retire le produit « ALL SEASONS MIX » (3,5 KG) de la marque GOOD de la vente et le rappelle auprès des consommateurs en raison de dépassement de la présence de graines d'ambrosie. Tom & Co demande à ses clients de ne pas utiliser ce produit et de le ramener au point de vente dans lequel il a été acheté, où il leur sera remboursé. Description du produit :",
+        "fr": "En accord avec l’AFSCA, la société Tom & Co retire le produit « ALL SEASONS MIX » (3,5 KG) de la marque GOOD de la vente et le rappelle auprès des consommateurs en raison de dépassement de la présence de graines d'ambrosie. Tom & Co demande à ses clients de ne pas utiliser ce produit et de le ramener au point de vente dans lequel il a été acheté, où il leur sera remboursé. Description du produit :",
+        "nl": "En accord avec l’AFSCA, la société Tom & Co retire le produit « ALL SEASONS MIX » (3,5 KG) de la marque GOOD de la vente et le rappelle auprès des consommateurs en raison de dépassement de la présence de graines d'ambrosie. Tom & Co demande à ses clients de ne pas utiliser ce produit et de le ramener au point de vente dans lequel il a été acheté, où il leur sera remboursé. Description du produit :"
+      },
+      "url": "https://favv-afsca.be/fr/produits/rappel-de-tom-co",
+      "countries": [
+        "BE"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "foodGroups": [],
+      "pregnancyRelevance": "low",
+      "audience": "general",
+      "hazardTypes": [],
+      "dietRelevant": false,
+      "pregnancySummaryKey": "general"
     },
     {
       "id": "rappelconso-2026-12-0017",
@@ -8904,34 +9100,6 @@
       "audience": "general",
       "hazardTypes": [],
       "dietRelevant": true,
-      "pregnancySummaryKey": "general"
-    },
-    {
-      "id": "favv-rappel-de-tom-co",
-      "source": "FAVV",
-      "date": "2026-12-02",
-      "title": {
-        "en": "Rappel de Tom & Co | Agence fédérale pour la sécurité de la chaîne alimentaire",
-        "fr": "Rappel de Tom & Co | Agence fédérale pour la sécurité de la chaîne alimentaire",
-        "nl": "Rappel de Tom & Co | Agence fédérale pour la sécurité de la chaîne alimentaire"
-      },
-      "description": {
-        "en": "En accord avec l’AFSCA, la société Tom & Co retire le produit « ALL SEASONS MIX » (3,5 KG) de la marque GOOD de la vente et le rappelle auprès des consommateurs en raison de dépassement de la présence de graines d'ambrosie. Tom & Co demande à ses clients de ne pas utiliser ce produit et de le ramener au point de vente dans lequel il a été acheté, où il leur sera remboursé. Description du produit :",
-        "fr": "En accord avec l’AFSCA, la société Tom & Co retire le produit « ALL SEASONS MIX » (3,5 KG) de la marque GOOD de la vente et le rappelle auprès des consommateurs en raison de dépassement de la présence de graines d'ambrosie. Tom & Co demande à ses clients de ne pas utiliser ce produit et de le ramener au point de vente dans lequel il a été acheté, où il leur sera remboursé. Description du produit :",
-        "nl": "En accord avec l’AFSCA, la société Tom & Co retire le produit « ALL SEASONS MIX » (3,5 KG) de la marque GOOD de la vente et le rappelle auprès des consommateurs en raison de dépassement de la présence de graines d'ambrosie. Tom & Co demande à ses clients de ne pas utiliser ce produit et de le ramener au point de vente dans lequel il a été acheté, où il leur sera remboursé. Description du produit :"
-      },
-      "url": "https://favv-afsca.be/fr/produits/rappel-de-tom-co",
-      "countries": [
-        "BE"
-      ],
-      "languages": [
-        "fr"
-      ],
-      "foodGroups": [],
-      "pregnancyRelevance": "low",
-      "audience": "general",
-      "hazardTypes": [],
-      "dietRelevant": false,
       "pregnancySummaryKey": "general"
     },
     {
@@ -12664,34 +12832,6 @@
       ],
       "foodGroups": [
         "plant"
-      ],
-      "pregnancyRelevance": "low",
-      "audience": "general",
-      "hazardTypes": [],
-      "dietRelevant": true,
-      "pregnancySummaryKey": "general"
-    },
-    {
-      "id": "nvwa-vliet-roomkaas-ananas-125-gram",
-      "source": "NVWA",
-      "date": "2026-09-07",
-      "title": {
-        "en": "Veiligheidswaarschuwing Hoogvliet roomkaas ananas 125 gram",
-        "fr": "Veiligheidswaarschuwing Hoogvliet roomkaas ananas 125 gram",
-        "nl": "Veiligheidswaarschuwing Hoogvliet roomkaas ananas 125 gram"
-      },
-      "description": {
-        "en": "Hoogvliet waarschuwt voor roomkaas ananas 125 gram. Er staat een verkeerde houdbaarheidsdatum op de verpakking (jaartal 2027 in plaats van 2026). Eet het product niet. Zie de website van Hoogvliet",
-        "fr": "Hoogvliet waarschuwt voor roomkaas ananas 125 gram. Er staat een verkeerde houdbaarheidsdatum op de verpakking (jaartal 2027 in plaats van 2026). Eet het product niet. Zie de website van Hoogvliet",
-        "nl": "Hoogvliet waarschuwt voor roomkaas ananas 125 gram. Er staat een verkeerde houdbaarheidsdatum op de verpakking (jaartal 2027 in plaats van 2026). Eet het product niet. Zie de website van Hoogvliet"
-      },
-      "url": "https://www.nvwa.nl/actueel/nieuws/2026/09/07/veiligheidswaarschuwing-hoogvliet-roomkaas-ananas-125-gram",
-      "countries": [
-        "NL",
-        "BE"
-      ],
-      "foodGroups": [
-        "dairy"
       ],
       "pregnancyRelevance": "low",
       "audience": "general",
